@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Customer_Name,Category,Product,Quantity,Price,Sales,Profit,Region
+1001,22-02-2025,Ishita Reddy,Electronics,Headphones,3,1423.47,4270.41,460.81,West
+1002,14-01-2025,Ishita Kumar,Electronics,Headphones,1,1415.59,1415.59,256.32,West
+1003,23-03-2025,Kavya Gupta,Furniture,Table,5,6211.65,31058.25,7884.45,East
+1004,03-07-2025,Pooja Nair,Furniture,Desk,3,6903.32,20709.96,3230.45,East
+1005,10-02-2025,Ishita Singh,Electronics,Smartwatch,5,3237.38,16186.9,4280.77,East
+1006,10-02-2025,Meera Reddy,Furniture,Chair,1,4645.14,4645.14,1089.81,West
+1007,10-12-2025,Vikram Reddy,Clothing,Shirt,3,1119.04,3357.12,507.11,South
+1008,24-11-2025,Ishita Kumar,Furniture,Desk,4,7319.18,29276.72,8136.14,East
+1009,03-02-2025,Rohit Nair,Electronics,Mouse,1,742.71,742.71,119.01,East
+1010,15-03-2025,Vikram Patel,Furniture,Table,4,7000.09,28000.36,5840.05,South
+1011,23-04-2025,Kiran Verma,Clothing,Hoodie,4,2051.17,8204.68,1311.77,West
+1012,15-12-2025,Kavya Nair,Electronics,Headphones,1,1395.85,1395.85,156.33,North
+1013,11-10-2025,Rahul Reddy,Home & Kitchen,Toaster,5,2308.37,11541.85,2144.74,East
+1014,15-05-2025,Sai Patel,Clothing,T-Shirt,3,493.48,1480.44,252.78,North
+1015,24-03-2025,Ishita Verma,Clothing,Hoodie,5,1785.59,8927.95,1381.89,North
+1016,07-06-2025,Meera Sharma,Clothing,Shirt,1,1106.85,1106.85,168.9,South
+1017,30-09-2025,Kiran Patel,Electronics,Headphones,4,1594.81,6379.24,1758.1,West
+1018,19-04-2025,Ishita Kumar,Furniture,Bookshelf,5,5587.33,27936.65,4599.14,East
+1019,07-05-2025,Meera Reddy,Home & Kitchen,Kettle,4,1511.89,6047.56,1029.88,East
+1020,06-02-2025,Priya Kumar,Electronics,Speaker,5,2081.25,10406.25,1290.83,North
+1021,06-09-2025,Rohit Verma,Electronics,Keyboard,1,1203.4,1203.4,163.3,South
+1022,19-02-2025,Kavya Gupta,Home & Kitchen,Cookware Set,4,4458.3,17833.2,2105.78,West
+1023,20-02-2025,Priya Rao,Home & Kitchen,Toaster,1,2172.81,2172.81,601.51,East
+1024,05-08-2025,Ananya Singh,Electronics,Mouse,2,656.63,1313.26,222.89,West
+1025,20-02-2025,Priya Verma,Furniture,Chair,4,4777.22,19108.88,4800.02,North
+1026,25-07-2025,Priya Patel,Electronics,Mouse,2,686.9,1373.8,242.16,West
+1027,27-05-2025,Kavya Verma,Electronics,Smartwatch,3,3798.56,11395.68,2701.07,West
+1028,05-10-2025,Priya Gupta,Furniture,Desk,3,7076.55,21229.65,1946.69,North
+1029,22-03-2025,Priya Verma,Electronics,Speaker,4,2201.25,8805,2206.04,North
+1030,26-07-2025,Sneha Nair,Furniture,Chair,5,4111.16,20555.8,5187.54,South
+1031,25-09-2025,Aditya Singh,Electronics,Speaker,1,2164.46,2164.46,425.82,South
+1032,03-06-2025,Varun Gupta,Clothing,Jeans,3,1566.65,4699.95,1007.38,North
+1033,07-02-2025,Ishita Kumar,Electronics,Smartwatch,5,3848.92,19244.6,5373.46,East
+1034,22-03-2025,Varun Verma,Furniture,Bookshelf,1,5594.44,5594.44,861.01,East
+1035,10-03-2025,Vikram Reddy,Electronics,Speaker,3,2389.97,7169.91,722.13,North
+1036,15-04-2025,Vikram Verma,Furniture,Bookshelf,3,5309.02,15927.06,3560.06,West
+1037,23-01-2025,Rahul Gupta,Clothing,T-Shirt,1,513.43,513.43,126.24,South
+1038,05-01-2025,Sneha Reddy,Clothing,Jeans,4,1616.54,6466.16,1070.39,South
+1039,22-01-2025,Divya Gupta,Electronics,Keyboard,5,1212.61,6063.05,1006.21,North
+1040,14-10-2025,Kavya Nair,Clothing,Jeans,2,1653.42,3306.84,498.46,South
+1041,20-06-2025,Kavya Kumar,Furniture,Desk,2,8072.12,16144.24,1371.57,East
+1042,24-04-2025,Rohit Mehta,Furniture,Chair,4,4834.95,19339.8,4868.19,East
+1043,18-06-2025,Vikram Reddy,Clothing,Jeans,2,1447.57,2895.14,343.44,East
+1044,19-06-2025,Rahul Reddy,Clothing,Hoodie,4,1968.22,7872.88,1958.24,East
+1045,26-06-2025,Aditya Rao,Furniture,Lamp,3,1633.77,4901.31,976.9,North
+1046,01-01-2025,Sai Verma,Home & Kitchen,Storage Set,2,855.85,1711.7,379.58,South
+1047,16-11-2025,Aditya Reddy,Clothing,Shirt,1,1307.73,1307.73,345.44,East
+1048,07-03-2025,Rohit Rao,Clothing,Shirt,3,1176.58,3529.74,491.1,West
+1049,01-01-2025,Divya Singh,Furniture,Lamp,5,1728.34,8641.7,1638.36,South
+1050,15-08-2025,Rohit Verma,Home & Kitchen,Storage Set,5,927.85,4639.25,802.58,West
+1051,21-06-2025,Arjun Kumar,Furniture,Chair,3,4513.91,13541.73,2797.56,East
+1052,01-09-2025,Aditi Reddy,Furniture,Desk,2,6786.64,13573.28,1750.53,West
+1053,24-07-2025,Meera Patel,Home & Kitchen,Storage Set,2,939.3,1878.6,294.56,North
+1054,23-09-2025,Varun Sharma,Electronics,Smartwatch,2,3273.12,6546.24,1777.91,South
+1055,14-10-2025,Aditi Gupta,Electronics,Smartwatch,2,3710.99,7421.98,1584.71,West
+1056,01-09-2025,Varun Singh,Home & Kitchen,Storage Set,4,971.5,3886,888.85,South
+1057,09-02-2025,Divya Kumar,Clothing,Hoodie,4,1948.16,7792.64,1051.38,East
+1058,16-07-2025,Kiran Kumar,Clothing,Jacket,5,2565.12,12825.6,1412.95,North
+1059,16-04-2025,Kavya Rao,Home & Kitchen,Toaster,3,2117.9,6353.7,1036.64,North
+1060,19-07-2025,Kavya Verma,Home & Kitchen,Toaster,1,2285.95,2285.95,319.4,South
+1061,22-06-2025,Nikhil Patel,Home & Kitchen,Cookware Set,3,4146.1,12438.3,1067.27,West
+1062,16-10-2025,Rahul Reddy,Furniture,Lamp,5,1629.71,8148.55,1294.02,West
+1063,19-04-2025,Varun Gupta,Furniture,Table,2,5915.37,11830.74,1843.48,East
+1064,10-01-2025,Ishita Sharma,Home & Kitchen,Kettle,4,1330.64,5322.56,512.99,East
+1065,13-04-2025,Rahul Nair,Furniture,Chair,1,4728.81,4728.81,1276.41,South
+1066,22-04-2025,Varun Singh,Furniture,Desk,4,7754.19,31016.76,5979.84,East
+1067,25-03-2025,Divya Reddy,Furniture,Lamp,5,1966.94,9834.7,2199.74,North
+1068,08-02-2025,Rakesh Kumar,Clothing,Hoodie,4,1860.73,7442.92,1659.79,North
+1069,22-01-2025,Pooja Verma,Clothing,Hoodie,1,2012.57,2012.57,388.8,West
+1070,04-08-2025,Neha Reddy,Clothing,T-Shirt,5,514.75,2573.75,212.41,West
+1071,30-11-2025,Vikram Nair,Clothing,Shirt,2,1184.52,2369.04,537.2,West
+1072,14-02-2025,Vikram Mehta,Home & Kitchen,Toaster,5,2002.73,10013.65,2506.84,South
+1073,11-09-2025,Aditya Patel,Home & Kitchen,Storage Set,5,930.27,4651.35,685.05,West
+1074,26-12-2025,Vikram Verma,Furniture,Bookshelf,3,5033.95,15101.85,3867.04,North
+1075,04-05-2025,Neha Mehta,Furniture,Chair,2,4698.07,9396.14,1669.84,West
+1076,06-06-2025,Rakesh Gupta,Electronics,Headphones,3,1416.48,4249.44,927.9,West
+1077,19-05-2025,Divya Singh,Clothing,Shirt,5,1159.39,5796.95,1278.64,South
+1078,20-12-2025,Ananya Kumar,Electronics,Mouse,3,646.74,1940.22,363.16,South
+1079,25-05-2025,Sneha Kumar,Home & Kitchen,Kettle,5,1533.45,7667.25,1417.88,East
+1080,06-03-2025,Vikram Sharma,Furniture,Bookshelf,2,4994.36,9988.72,2213.54,North
+1081,26-05-2025,Neha Mehta,Clothing,Jeans,4,1472.83,5891.32,485.76,West
+1082,28-02-2025,Arjun Rao,Clothing,Jeans,1,1520.79,1520.79,383.76,West
+1083,05-06-2025,Arjun Kumar,Electronics,Speaker,1,2046.76,2046.76,495.78,North
+1084,25-09-2025,Nikhil Mehta,Home & Kitchen,Storage Set,5,952.33,4761.65,595.86,West
+1085,09-11-2025,Sneha Kumar,Clothing,Hoodie,4,1826.04,7304.16,1491.55,South
+1086,22-03-2025,Rahul Rao,Clothing,T-Shirt,2,473.99,947.98,180.49,West
+1087,26-12-2025,Varun Reddy,Home & Kitchen,Kettle,1,1324.81,1324.81,293.3,South
+1088,28-11-2025,Kiran Singh,Clothing,Hoodie,2,1871.55,3743.1,707.12,South
+1089,19-10-2025,Divya Mehta,Electronics,Headphones,2,1587.79,3175.58,631.97,North
+1090,10-09-2025,Varun Reddy,Home & Kitchen,Kettle,4,1523.95,6095.8,1097.82,North
+1091,12-12-2025,Rakesh Nair,Home & Kitchen,Kettle,5,1330.1,6650.5,653.51,North
+1092,23-09-2025,Varun Singh,Clothing,Hoodie,1,1999.98,1999.98,230.07,South
+1093,14-06-2025,Sneha Patel,Home & Kitchen,Toaster,1,2087.4,2087.4,337.47,East
+1094,09-10-2025,Priya Mehta,Home & Kitchen,Toaster,3,2168.29,6504.87,1041.37,North
+1095,21-09-2025,Rahul Verma,Clothing,Jacket,3,2584.92,7754.76,1818.57,West
+1096,13-09-2025,Varun Sharma,Home & Kitchen,Mixer,2,3211.8,6423.6,1313.8,South
+1097,24-12-2025,Neha Reddy,Clothing,Hoodie,2,2062.52,4125.04,691.45,North
+1098,17-02-2025,Meera Reddy,Furniture,Desk,3,7576.26,22728.78,4328.7,West
+1099,28-12-2025,Vikram Rao,Electronics,Mouse,4,760.57,3042.28,420.97,West
+1100,03-11-2025,Sai Patel,Home & Kitchen,Cookware Set,4,4243.06,16972.24,2659.84,North
+1101,02-01-2025,Divya Singh,Clothing,Shirt,3,1304.22,3912.66,710.33,West
+1102,06-10-2025,Nikhil Mehta,Furniture,Table,5,6479.64,32398.2,4745.95,East
+1103,30-07-2025,Priya Gupta,Furniture,Desk,5,7324.46,36622.3,9199.62,West
+1104,15-09-2025,Rakesh Gupta,Home & Kitchen,Toaster,2,2098.04,4196.08,366.75,North
+1105,15-03-2025,Kavya Patel,Home & Kitchen,Mixer,5,3462.68,17313.4,1438.22,North
+1106,11-02-2025,Aditya Verma,Home & Kitchen,Kettle,3,1434.51,4303.53,686.4,West
+1107,20-11-2025,Divya Kumar,Clothing,Shirt,5,1088.62,5443.1,509.93,North
+1108,15-01-2025,Priya Gupta,Home & Kitchen,Mixer,1,3163.95,3163.95,692.27,North
+1109,30-07-2025,Rakesh Patel,Clothing,Jacket,3,2761.18,8283.54,1067.25,South
+1110,04-05-2025,Neha Nair,Furniture,Chair,5,4833.76,24168.8,4929.04,South
+1111,27-08-2025,Divya Verma,Furniture,Table,3,6447.44,19342.32,4127.03,South
+1112,06-08-2025,Vikram Mehta,Electronics,Smartwatch,3,3841.36,11524.08,1611.42,East
+1113,03-07-2025,Rakesh Singh,Furniture,Table,4,5988.65,23954.6,3743.45,East
+1114,26-01-2025,Aditi Mehta,Electronics,Smartwatch,3,3155.67,9467.01,2395.28,East
+1115,09-05-2025,Kiran Reddy,Furniture,Lamp,3,1698.84,5096.52,601.52,North
+1116,16-02-2025,Divya Gupta,Clothing,Shirt,1,1219.1,1219.1,276.09,West
+1117,07-07-2025,Sai Verma,Furniture,Desk,2,7929.77,15859.54,4048.82,East
+1118,23-06-2025,Sneha Mehta,Furniture,Bookshelf,4,5686.08,22744.32,3162.1,North
+1119,07-07-2025,Arjun Rao,Furniture,Desk,4,8200.9,32803.6,7902.96,North
+1120,11-12-2025,Vikram Nair,Clothing,Hoodie,1,1882.82,1882.82,403.99,West
+1121,15-10-2025,Aditya Nair,Clothing,T-Shirt,2,497.15,994.3,202.75,South
+1122,24-01-2025,Priya Singh,Electronics,Smartwatch,3,3604.47,10813.41,1117.41,West
+1123,21-08-2025,Pooja Verma,Electronics,Headphones,2,1616.18,3232.36,346.29,West
+1124,24-05-2025,Priya Gupta,Furniture,Table,1,6933.8,6933.8,1408.47,South
+1125,18-12-2025,Pooja Verma,Home & Kitchen,Toaster,2,2249.29,4498.58,449.28,East
+1126,21-08-2025,Arjun Kumar,Electronics,Smartwatch,3,3282.87,9848.61,1028.51,North
+1127,16-04-2025,Arjun Verma,Electronics,Keyboard,2,1317.32,2634.64,625.45,South
+1128,02-11-2025,Rahul Singh,Furniture,Desk,3,7911.55,23734.65,5642.41,South
+1129,14-01-2025,Kiran Sharma,Furniture,Lamp,3,1907.46,5722.38,583.6,East
+1130,06-03-2025,Kavya Verma,Furniture,Lamp,3,1625.68,4877.04,649,North
+1131,25-02-2025,Varun Verma,Electronics,Smartwatch,4,3694.61,14778.44,2699.25,South
+1132,01-02-2025,Neha Rao,Electronics,Speaker,3,2181.54,6544.62,1785.41,West
+1133,08-11-2025,Kiran Reddy,Electronics,Smartwatch,4,3201.44,12805.76,1231.38,South
+1134,02-11-2025,Sai Singh,Clothing,Hoodie,5,1918.38,9591.9,1391.18,West
+1135,10-10-2025,Rohit Rao,Home & Kitchen,Mixer,1,3425.79,3425.79,720.04,West
+1136,18-02-2025,Aditya Rao,Furniture,Table,3,6925.64,20776.92,3319.03,East
+1137,16-02-2025,Arjun Reddy,Clothing,Jacket,2,2904.62,5809.24,1015.77,West
+1138,15-10-2025,Ishita Gupta,Electronics,Keyboard,2,1213.53,2427.06,478.84,North
+1139,28-05-2025,Aditi Singh,Home & Kitchen,Kettle,4,1503.07,6012.28,1348.03,East
+1140,25-04-2025,Sneha Gupta,Electronics,Speaker,5,2073.61,10368.05,2191.26,East
+1141,15-10-2025,Aditi Nair,Electronics,Keyboard,5,1134.28,5671.4,940.45,North
+1142,23-06-2025,Pooja Sharma,Clothing,T-Shirt,2,477.33,954.66,221.94,South
+1143,16-01-2025,Arjun Verma,Furniture,Lamp,4,1645.05,6580.2,1501.56,South
+1144,16-06-2025,Rakesh Nair,Home & Kitchen,Toaster,4,2033.18,8132.72,1252.53,North
+1145,11-02-2025,Vikram Mehta,Electronics,Mouse,2,735.62,1471.24,132.34,West
+1146,20-09-2025,Sneha Gupta,Home & Kitchen,Storage Set,4,884.55,3538.2,435.6,West
+1147,24-01-2025,Meera Rao,Electronics,Keyboard,5,1196.79,5983.95,1277.13,North
+1148,11-05-2025,Divya Gupta,Electronics,Mouse,3,762.35,2287.05,533.96,North
+1149,27-12-2025,Meera Verma,Electronics,Smartwatch,4,3272.99,13091.96,2042.89,East
+1150,09-02-2025,Aditya Nair,Electronics,Smartwatch,1,3455.35,3455.35,594.15,West
+1151,16-06-2025,Ananya Nair,Home & Kitchen,Toaster,3,1938.37,5815.11,489.47,West
+1152,29-10-2025,Nikhil Verma,Clothing,T-Shirt,4,534.45,2137.8,275.06,North
+1153,09-02-2025,Sai Reddy,Home & Kitchen,Kettle,3,1322.04,3966.12,935.3,South
+1154,12-04-2025,Ananya Nair,Clothing,Jacket,2,2652.31,5304.62,579.74,South
+1155,24-10-2025,Varun Nair,Electronics,Mouse,4,694.95,2779.8,535.8,East
+1156,05-06-2025,Vikram Nair,Clothing,Jeans,4,1461.85,5847.4,984.95,North
+1157,30-01-2025,Pooja Singh,Clothing,Hoodie,1,1827.95,1827.95,311.45,North
+1158,11-10-2025,Priya Mehta,Electronics,Speaker,5,2203.11,11015.55,1900.65,South
+1159,19-08-2025,Sneha Gupta,Clothing,Hoodie,4,1900.52,7602.08,2064.3,North
+1160,26-09-2025,Sai Nair,Furniture,Chair,2,4686.86,9373.72,2607.74,South
+1161,14-12-2025,Aditi Sharma,Clothing,Jacket,3,2736.95,8210.85,1928.67,East
+1162,10-05-2025,Aditi Patel,Electronics,Keyboard,1,1213.91,1213.91,190.96,East
+1163,02-12-2025,Nikhil Patel,Electronics,Speaker,2,2383.37,4766.74,677.1,North
+1164,07-03-2025,Sai Reddy,Clothing,Hoodie,4,1954.53,7818.12,1139.06,West
+1165,24-06-2025,Neha Kumar,Clothing,T-Shirt,3,480.89,1442.67,389.86,South
+1166,17-09-2025,Ishita Verma,Furniture,Desk,1,7193.69,7193.69,1709.39,North
+1167,03-04-2025,Aditi Patel,Clothing,Hoodie,2,1936.95,3873.9,429.42,West
+1168,16-08-2025,Aditi Singh,Electronics,Smartwatch,3,3623.45,10870.35,1386.04,West
+1169,29-08-2025,Rohit Gupta,Furniture,Lamp,2,1731.41,3462.82,837.05,West
+1170,24-03-2025,Rohit Nair,Home & Kitchen,Kettle,4,1400.81,5603.24,917.43,South
+1171,22-02-2025,Sai Reddy,Clothing,T-Shirt,4,537.41,2149.64,410.38,East
+1172,12-08-2025,Arjun Kumar,Electronics,Mouse,3,692.9,2078.7,379.72,West
+1173,01-05-2025,Nikhil Reddy,Clothing,T-Shirt,4,455.33,1821.32,328.57,East
+1174,29-11-2025,Aditya Patel,Furniture,Chair,3,4887.74,14663.22,3634.06,South
+1175,28-12-2025,Neha Mehta,Electronics,Keyboard,4,1247.06,4988.24,537.53,North
+1176,08-11-2025,Sai Rao,Electronics,Headphones,3,1414.7,4244.1,466.44,North
+1177,24-11-2025,Aditi Mehta,Clothing,Jeans,3,1478.99,4436.97,566.55,North
+1178,22-10-2025,Meera Patel,Electronics,Smartwatch,5,3525.24,17626.2,3637.89,East
+1179,06-04-2025,Arjun Verma,Home & Kitchen,Mixer,5,3105.8,15529,3014.69,East
+1180,11-10-2025,Rahul Rao,Electronics,Speaker,5,2203.22,11016.1,3058.8,West
+1181,04-02-2025,Pooja Kumar,Electronics,Smartwatch,3,3327.56,9982.68,831.04,North
+1182,26-11-2025,Ananya Mehta,Clothing,Jeans,1,1552.74,1552.74,229.35,West
+1183,19-01-2025,Divya Kumar,Furniture,Desk,1,7824.07,7824.07,2102.49,North
+1184,06-10-2025,Neha Singh,Furniture,Chair,3,4890.03,14670.09,2685.75,North
+1185,02-12-2025,Aditya Singh,Furniture,Bookshelf,3,5576.62,16729.86,1498.34,North
+1186,17-07-2025,Aditya Patel,Clothing,Shirt,4,1258.39,5033.56,1303.33,West
+1187,06-08-2025,Arjun Rao,Home & Kitchen,Kettle,5,1334.68,6673.4,644.13,South
+1188,06-06-2025,Varun Nair,Clothing,Jacket,1,2564.84,2564.84,544.22,West
+1189,30-06-2025,Aditi Rao,Furniture,Table,3,6431.27,19293.81,4348.11,East
+1190,14-12-2025,Ananya Sharma,Electronics,Headphones,4,1458.99,5835.96,1401.91,South
+1191,07-07-2025,Pooja Rao,Home & Kitchen,Mixer,2,2923.03,5846.06,1377.93,North
+1192,21-10-2025,Kiran Verma,Furniture,Table,3,6333.62,19000.86,4419.92,East
+1193,06-04-2025,Neha Verma,Home & Kitchen,Kettle,3,1329.89,3989.67,409.7,West
+1194,10-11-2025,Divya Mehta,Electronics,Keyboard,3,1248.97,3746.91,460.55,South
+1195,16-08-2025,Arjun Gupta,Electronics,Mouse,1,693.29,693.29,180.07,East
+1196,22-03-2025,Ananya Gupta,Electronics,Speaker,5,2107.76,10538.8,1475.34,South
+1197,04-07-2025,Ishita Nair,Electronics,Mouse,2,663.14,1326.28,237.14,East
+1198,08-06-2025,Nikhil Mehta,Home & Kitchen,Storage Set,2,920.15,1840.3,178.96,West
+1199,07-02-2025,Varun Mehta,Home & Kitchen,Storage Set,1,832.56,832.56,119.39,East
+1200,10-08-2025,Sai Sharma,Furniture,Lamp,5,1685.51,8427.55,2302.85,North
+1201,26-04-2025,Pooja Verma,Furniture,Bookshelf,2,4848.45,9696.9,2588.56,East
+1202,06-03-2025,Divya Nair,Electronics,Keyboard,2,1232.41,2464.82,468.73,North
+1203,06-11-2025,Aditya Nair,Furniture,Lamp,5,1675.51,8377.55,1773.92,North
+1204,16-05-2025,Rohit Nair,Electronics,Headphones,1,1634.56,1634.56,382.82,West
+1205,05-09-2025,Meera Rao,Electronics,Smartwatch,5,3352.77,16763.85,4548.54,East
+1206,26-08-2025,Rohit Gupta,Home & Kitchen,Mixer,1,2981.17,2981.17,486.3,South
+1207,09-07-2025,Sai Verma,Clothing,Jacket,3,3066.21,9198.63,976.46,North
+1208,14-03-2025,Sneha Sharma,Clothing,Jeans,4,1479.21,5916.84,1005.38,East
+1209,23-03-2025,Aditya Nair,Home & Kitchen,Storage Set,4,854.69,3418.76,865.16,East
+1210,07-06-2025,Neha Sharma,Furniture,Desk,4,8243.95,32975.8,5716.78,North
+1211,30-06-2025,Priya Sharma,Home & Kitchen,Storage Set,4,984,3936,484.24,East
+1212,25-02-2025,Kavya Patel,Home & Kitchen,Storage Set,4,861.43,3445.72,281.29,East
+1213,15-10-2025,Rohit Gupta,Clothing,Shirt,3,1090.86,3272.58,295.29,East
+1214,16-11-2025,Aditi Reddy,Electronics,Smartwatch,5,3465.25,17326.25,3291.49,South
+1215,07-07-2025,Kiran Kumar,Electronics,Smartwatch,3,3706.43,11119.29,1643.62,West
+1216,31-08-2025,Sai Mehta,Electronics,Headphones,1,1391.11,1391.11,203.95,South
+1217,12-11-2025,Divya Nair,Furniture,Bookshelf,5,5011.27,25056.35,3973.71,East
+1218,19-06-2025,Sneha Rao,Home & Kitchen,Storage Set,3,895.48,2686.44,223.85,East
+1219,24-10-2025,Rakesh Kumar,Electronics,Speaker,4,2096.83,8387.32,1770.72,North
+1220,14-07-2025,Kiran Kumar,Home & Kitchen,Cookware Set,5,4308.38,21541.9,4393.41,North
+1221,31-07-2025,Rohit Rao,Electronics,Mouse,1,691.75,691.75,113.28,West
+1222,06-12-2025,Neha Verma,Electronics,Mouse,5,659.03,3295.15,477.83,West
+1223,01-07-2025,Vikram Nair,Clothing,Jeans,4,1731.88,6927.52,1028.5,West
+1224,02-06-2025,Divya Kumar,Furniture,Desk,3,7587.13,22761.39,2844.57,West
+1225,21-05-2025,Divya Reddy,Clothing,Shirt,3,1214.52,3643.56,972.46,West
+1226,10-02-2025,Pooja Mehta,Home & Kitchen,Kettle,2,1341.33,2682.66,368.94,East
+1227,15-10-2025,Vikram Patel,Home & Kitchen,Cookware Set,2,4475.48,8950.96,1201.46,North
+1228,23-11-2025,Meera Sharma,Furniture,Desk,1,7754.75,7754.75,1444,North
+1229,03-01-2025,Ishita Patel,Home & Kitchen,Kettle,4,1288.15,5152.6,1206.5,West
+1230,27-05-2025,Priya Reddy,Home & Kitchen,Toaster,2,2207.48,4414.96,606.83,South
+1231,19-01-2025,Nikhil Mehta,Electronics,Mouse,4,753.51,3014.04,347.09,South
+1232,21-06-2025,Divya Mehta,Clothing,T-Shirt,1,479.84,479.84,96.24,West
+1233,19-06-2025,Ananya Mehta,Furniture,Lamp,4,1718.22,6872.88,1661.61,East
+1234,09-04-2025,Ananya Nair,Furniture,Chair,3,4761.69,14285.07,2764.96,West
+1235,05-04-2025,Kiran Mehta,Home & Kitchen,Storage Set,3,825.61,2476.83,529.67,East
+1236,17-05-2025,Aditya Singh,Furniture,Chair,3,4395.22,13185.66,2232.95,North
+1237,07-06-2025,Ananya Rao,Clothing,Jacket,2,2554.79,5109.58,529.58,East
+1238,10-03-2025,Neha Patel,Electronics,Keyboard,3,1227.51,3682.53,455.99,West
+1239,07-12-2025,Rohit Kumar,Clothing,Shirt,5,1299.07,6495.35,1503.48,North
+1240,01-02-2025,Ishita Verma,Home & Kitchen,Storage Set,3,824.06,2472.18,476.72,South
+1241,15-12-2025,Rohit Nair,Furniture,Desk,3,8031.73,24095.19,4056.86,West
+1242,20-09-2025,Kavya Mehta,Electronics,Speaker,4,2335.82,9343.28,1594.77,North
+1243,22-04-2025,Rakesh Reddy,Home & Kitchen,Kettle,1,1370.87,1370.87,333.52,North
+1244,05-02-2025,Neha Sharma,Home & Kitchen,Kettle,1,1411.53,1411.53,129.93,East
+1245,27-11-2025,Kavya Gupta,Home & Kitchen,Cookware Set,2,4423.3,8846.6,2438.71,West
+1246,04-10-2025,Kiran Gupta,Home & Kitchen,Toaster,4,1923.7,7694.8,2099.36,North
+1247,25-04-2025,Rahul Sharma,Furniture,Lamp,4,1810.38,7241.52,1633.48,East
+1248,07-05-2025,Varun Gupta,Home & Kitchen,Storage Set,4,905.75,3623,886.45,South
+1249,11-11-2025,Rahul Kumar,Clothing,Jeans,1,1450.31,1450.31,307.52,South
+1250,27-12-2025,Priya Kumar,Electronics,Headphones,5,1360.07,6800.35,1357.06,North
+1251,29-01-2025,Kiran Verma,Home & Kitchen,Toaster,2,2116.7,4233.4,977.4,East
+1252,14-06-2025,Meera Singh,Furniture,Lamp,3,1827.89,5483.67,1285.96,South
+1253,30-10-2025,Ananya Rao,Furniture,Table,3,6207.7,18623.1,3563.41,West
+1254,02-08-2025,Kavya Patel,Electronics,Keyboard,4,1268.59,5074.36,729.42,East
+1255,03-06-2025,Kiran Mehta,Home & Kitchen,Cookware Set,5,4177.76,20888.8,5219.45,North
+1256,11-05-2025,Rohit Gupta,Home & Kitchen,Toaster,5,2112.6,10563,1665.61,North
+1257,27-01-2025,Vikram Rao,Home & Kitchen,Kettle,1,1409.98,1409.98,346.69,North
+1258,03-09-2025,Rohit Gupta,Electronics,Mouse,5,731.4,3657,701.3,East
+1259,03-09-2025,Meera Nair,Electronics,Mouse,2,764.69,1529.38,158.23,South
+1260,27-08-2025,Ishita Gupta,Home & Kitchen,Cookware Set,5,4050.16,20250.8,2766.5,East
+1261,29-08-2025,Aditya Kumar,Clothing,Jacket,5,3014.37,15071.85,2610.46,East
+1262,16-03-2025,Rahul Singh,Clothing,Shirt,1,1215.01,1215.01,150.97,West
+1263,06-05-2025,Neha Verma,Clothing,Jeans,2,1545.56,3091.12,482.12,East
+1264,30-06-2025,Ananya Patel,Clothing,Shirt,4,1190.6,4762.4,1078.94,West
+1265,08-02-2025,Priya Sharma,Furniture,Lamp,1,1808.62,1808.62,448.2,West
+1266,16-09-2025,Varun Gupta,Furniture,Desk,1,7810.75,7810.75,639.14,North
+1267,07-01-2025,Rahul Verma,Home & Kitchen,Toaster,1,1892.78,1892.78,360.25,East
+1268,02-04-2025,Sneha Reddy,Clothing,T-Shirt,5,531.32,2656.6,570.66,South
+1269,17-05-2025,Nikhil Reddy,Furniture,Desk,5,7539.68,37698.4,9162.33,East
+1270,03-06-2025,Arjun Sharma,Home & Kitchen,Toaster,5,1992.15,9960.75,2185.86,North
+1271,05-01-2025,Ananya Reddy,Home & Kitchen,Toaster,4,2122.13,8488.52,774.35,West
+1272,28-09-2025,Priya Kumar,Home & Kitchen,Kettle,5,1533.65,7668.25,2106.99,South
+1273,24-05-2025,Ishita Nair,Home & Kitchen,Kettle,1,1518.76,1518.76,329.4,North
+1274,31-12-2025,Nikhil Reddy,Furniture,Bookshelf,1,5679.93,5679.93,1121.26,East
+1275,13-12-2025,Ishita Gupta,Furniture,Lamp,2,1824.01,3648.02,911.6,West
+1276,20-02-2025,Kavya Kumar,Furniture,Chair,5,4720.91,23604.55,3521.14,North
+1277,17-06-2025,Rahul Singh,Clothing,Hoodie,5,2072.85,10364.25,1651.45,West
+1278,06-04-2025,Rakesh Rao,Home & Kitchen,Cookware Set,3,4244.55,12733.65,1974.8,North
+1279,31-12-2025,Kiran Rao,Clothing,Jeans,1,1466.25,1466.25,162.53,East
+1280,04-07-2025,Vikram Reddy,Clothing,T-Shirt,1,450.52,450.52,63.82,South
+1281,28-07-2025,Sneha Sharma,Electronics,Mouse,4,692.84,2771.36,529.19,North
+1282,17-07-2025,Rahul Singh,Clothing,Hoodie,1,1936.83,1936.83,458.81,West
+1283,20-10-2025,Sai Patel,Home & Kitchen,Mixer,5,3459.33,17296.65,4767.56,West
+1284,02-02-2025,Ananya Rao,Furniture,Desk,3,7201.7,21605.1,3859.21,East
+1285,07-05-2025,Neha Nair,Home & Kitchen,Kettle,4,1479.15,5916.6,900.65,South
+1286,20-06-2025,Aditi Rao,Home & Kitchen,Mixer,2,3074.98,6149.96,1659.04,East
+1287,01-11-2025,Kiran Singh,Home & Kitchen,Kettle,4,1488.33,5953.32,1499.65,East
+1288,13-06-2025,Divya Mehta,Furniture,Table,3,6080.93,18242.79,2912.42,South
+1289,28-02-2025,Rakesh Kumar,Clothing,Shirt,3,1275.96,3827.88,607.05,South
+1290,21-12-2025,Arjun Rao,Electronics,Smartwatch,2,3456.92,6913.84,955.95,West
+1291,05-08-2025,Nikhil Reddy,Furniture,Bookshelf,2,4942.79,9885.58,1095.61,West
+1292,21-12-2025,Kavya Verma,Home & Kitchen,Storage Set,4,906.19,3624.76,959.47,North
+1293,08-05-2025,Pooja Patel,Clothing,Hoodie,5,1952.51,9762.55,946.93,North
+1294,24-04-2025,Sai Verma,Home & Kitchen,Kettle,4,1289.66,5158.64,514.43,South
+1295,20-12-2025,Sai Patel,Home & Kitchen,Kettle,4,1389.66,5558.64,1200.17,East
+1296,13-02-2025,Sneha Patel,Electronics,Smartwatch,1,3356.8,3356.8,886.56,East
+1297,28-06-2025,Neha Reddy,Clothing,Jacket,4,2959.19,11836.76,2180.6,West
+1298,28-02-2025,Rahul Gupta,Home & Kitchen,Kettle,1,1344.07,1344.07,325.31,North
+1299,14-10-2025,Kavya Mehta,Furniture,Desk,5,7011.68,35058.4,3927.49,South
+1300,15-01-2025,Aditi Kumar,Home & Kitchen,Cookware Set,2,4318,8636,1437.26,West
+1301,27-12-2025,Arjun Nair,Home & Kitchen,Toaster,1,2185.99,2185.99,264.85,North
+1302,10-12-2025,Neha Verma,Furniture,Bookshelf,3,4884.96,14654.88,1506.39,East
+1303,23-08-2025,Aditi Patel,Home & Kitchen,Storage Set,4,915.66,3662.64,547.88,East
+1304,04-04-2025,Pooja Patel,Electronics,Mouse,3,646.5,1939.5,273.62,West
+1305,07-09-2025,Ishita Patel,Home & Kitchen,Storage Set,2,913.47,1826.94,300.73,South
+1306,14-11-2025,Priya Gupta,Home & Kitchen,Kettle,2,1312.39,2624.78,651.99,North
+1307,16-09-2025,Neha Rao,Home & Kitchen,Cookware Set,2,4464.78,8929.56,2435.68,West
+1308,23-04-2025,Divya Sharma,Home & Kitchen,Toaster,4,1960.25,7841,1513.94,East
+1309,11-09-2025,Ishita Verma,Furniture,Lamp,3,1680.56,5041.68,864.47,North
+1310,22-01-2025,Varun Verma,Electronics,Keyboard,5,1277.59,6387.95,979.73,South
+1311,19-08-2025,Vikram Gupta,Home & Kitchen,Mixer,2,3070.53,6141.06,1718.65,North
+1312,19-12-2025,Pooja Nair,Home & Kitchen,Mixer,2,3014.32,6028.64,1371.65,West
+1313,31-01-2025,Rakesh Gupta,Furniture,Lamp,2,1902.55,3805.1,923.52,East
+1314,21-09-2025,Sneha Patel,Furniture,Bookshelf,3,4980.91,14942.73,1994.39,West
+1315,16-03-2025,Aditya Kumar,Electronics,Keyboard,2,1248.34,2496.68,265.99,West
+1316,12-07-2025,Varun Reddy,Home & Kitchen,Cookware Set,5,4311.22,21556.1,4431.13,North
+1317,21-08-2025,Neha Gupta,Home & Kitchen,Storage Set,3,935.05,2805.15,716.61,North
+1318,23-07-2025,Rohit Rao,Electronics,Smartwatch,3,3745.07,11235.21,2686.74,South
+1319,23-10-2025,Kiran Nair,Home & Kitchen,Kettle,3,1491.94,4475.82,660.41,West
+1320,24-08-2025,Rahul Reddy,Clothing,T-Shirt,1,459.96,459.96,108.91,South
+1321,19-12-2025,Kiran Singh,Home & Kitchen,Toaster,1,2306.57,2306.57,381.88,South
+1322,29-11-2025,Ananya Sharma,Clothing,T-Shirt,3,475.04,1425.12,219.99,West
+1323,01-01-2025,Rohit Mehta,Clothing,Jeans,4,1649.76,6599.04,1456.67,North
+1324,05-01-2025,Aditya Reddy,Furniture,Lamp,2,1807,3614,610.81,West
+1325,22-02-2025,Sneha Gupta,Furniture,Table,1,6147.63,6147.63,601.65,East
+1326,10-03-2025,Kiran Reddy,Clothing,Jeans,4,1687.51,6750.04,1556.77,North
+1327,19-03-2025,Kavya Nair,Furniture,Table,3,6789.16,20367.48,4187.88,West
+1328,16-07-2025,Pooja Rao,Furniture,Chair,1,4176.01,4176.01,436.94,East
+1329,04-11-2025,Aditi Nair,Furniture,Desk,3,7716.93,23150.79,3001.12,East
+1330,20-07-2025,Divya Sharma,Electronics,Keyboard,2,1204.26,2408.52,438.12,South
+1331,06-02-2025,Sai Sharma,Home & Kitchen,Toaster,1,1991.25,1991.25,413.42,East
+1332,07-07-2025,Ishita Patel,Clothing,Jeans,4,1715.46,6861.84,1328.97,West
+1333,21-01-2025,Priya Rao,Electronics,Headphones,5,1370.26,6851.3,907.37,East
+1334,12-11-2025,Kiran Singh,Home & Kitchen,Toaster,4,1924.62,7698.48,1442.03,North
+1335,21-03-2025,Ishita Gupta,Clothing,T-Shirt,5,542.09,2710.45,745,West
+1336,30-01-2025,Meera Reddy,Electronics,Keyboard,4,1255.19,5020.76,1251.64,West
+1337,03-12-2025,Ananya Reddy,Electronics,Smartwatch,5,3576.18,17880.9,2536.55,North
+1338,22-09-2025,Vikram Patel,Furniture,Chair,2,4496.77,8993.54,1343.1,East
+1339,08-08-2025,Vikram Verma,Furniture,Bookshelf,1,5482.29,5482.29,470.77,North
+1340,29-01-2025,Neha Nair,Clothing,Hoodie,1,1898.54,1898.54,345.83,South
+1341,12-12-2025,Sneha Kumar,Clothing,Jeans,3,1687.47,5062.41,1310.42,North
+1342,18-03-2025,Ananya Sharma,Electronics,Headphones,2,1363.79,2727.58,416.76,West
+1343,19-05-2025,Arjun Nair,Furniture,Bookshelf,2,5112.91,10225.82,2291.17,East
+1344,24-01-2025,Nikhil Reddy,Electronics,Speaker,1,2058.91,2058.91,495.92,West
+1345,08-07-2025,Rohit Singh,Clothing,Jacket,3,2568.38,7705.14,1320.27,East
+1346,11-04-2025,Ishita Kumar,Furniture,Table,3,6619.2,19857.6,3548,South
+1347,22-12-2025,Rahul Gupta,Electronics,Smartwatch,1,3313.1,3313.1,494.6,North
+1348,03-08-2025,Neha Sharma,Home & Kitchen,Kettle,1,1317.45,1317.45,364.44,South
+1349,24-09-2025,Kavya Gupta,Clothing,T-Shirt,1,542.13,542.13,140.66,West
+1350,21-07-2025,Arjun Nair,Electronics,Speaker,1,2202.39,2202.39,456.87,North
+1351,21-07-2025,Aditya Gupta,Home & Kitchen,Cookware Set,2,4025.01,8050.02,2013.98,West
+1352,27-10-2025,Sneha Patel,Clothing,Jeans,1,1741.94,1741.94,186.77,North
+1353,03-07-2025,Rohit Mehta,Furniture,Table,4,6258.24,25032.96,2607.12,East
+1354,05-06-2025,Aditi Sharma,Home & Kitchen,Kettle,1,1285.32,1285.32,310.43,South
+1355,22-07-2025,Sai Sharma,Clothing,Jeans,1,1667.57,1667.57,456.38,East
+1356,12-10-2025,Ishita Kumar,Clothing,Jeans,1,1744.67,1744.67,437.77,North
+1357,24-04-2025,Kiran Kumar,Home & Kitchen,Mixer,2,2957.73,5915.46,546.2,West
+1358,08-02-2025,Rahul Reddy,Clothing,T-Shirt,5,508.61,2543.05,670.06,South
+1359,19-06-2025,Sneha Sharma,Home & Kitchen,Cookware Set,1,4540.27,4540.27,1116.32,West
+1360,12-09-2025,Rahul Rao,Electronics,Mouse,5,690.64,3453.2,776.58,West
+1361,17-08-2025,Kiran Sharma,Furniture,Bookshelf,2,5624.64,11249.28,1518.61,South
+1362,14-02-2025,Vikram Rao,Clothing,Shirt,4,1291.87,5167.48,908.47,South
+1363,06-10-2025,Rahul Rao,Home & Kitchen,Cookware Set,5,3989.28,19946.4,5561.4,East
+1364,14-06-2025,Nikhil Singh,Home & Kitchen,Storage Set,4,871.93,3487.72,673.58,South
+1365,24-05-2025,Priya Mehta,Electronics,Keyboard,5,1132.56,5662.8,1467.53,East
+1366,01-10-2025,Priya Kumar,Furniture,Desk,1,7121.79,7121.79,913.23,West
+1367,24-12-2025,Pooja Nair,Clothing,Jeans,2,1515.7,3031.4,435.31,North
+1368,10-09-2025,Ishita Singh,Clothing,Hoodie,5,1764,8820,2378.52,South
+1369,11-01-2025,Sai Mehta,Home & Kitchen,Mixer,1,2915.95,2915.95,584.16,North
+1370,01-04-2025,Aditya Sharma,Clothing,Hoodie,2,2016.45,4032.9,597.48,North
+1371,06-07-2025,Arjun Gupta,Furniture,Lamp,2,1898.77,3797.54,946.71,West
+1372,12-08-2025,Neha Gupta,Electronics,Keyboard,3,1157.42,3472.26,955.47,South
+1373,19-12-2025,Divya Patel,Clothing,Jeans,5,1700.63,8503.15,1323.74,South
+1374,18-10-2025,Priya Patel,Electronics,Speaker,4,2354.33,9417.32,2205.22,East
+1375,09-02-2025,Meera Gupta,Furniture,Lamp,1,1957.21,1957.21,211.63,East
+1376,08-05-2025,Arjun Gupta,Furniture,Chair,3,4451.97,13355.91,1776.9,East
+1377,27-03-2025,Kavya Mehta,Electronics,Headphones,1,1465.78,1465.78,332.02,West
+1378,23-10-2025,Meera Patel,Clothing,Hoodie,4,1748.54,6994.16,1230.26,West
+1379,23-02-2025,Arjun Gupta,Electronics,Headphones,3,1356.02,4068.06,537.9,South
+1380,17-02-2025,Aditya Nair,Home & Kitchen,Cookware Set,1,4239.52,4239.52,1100.68,West
+1381,28-01-2025,Sneha Gupta,Electronics,Smartwatch,2,3575.12,7150.24,1192.95,South
+1382,16-05-2025,Divya Singh,Furniture,Table,5,6788.65,33943.25,7671,South
+1383,20-03-2025,Priya Gupta,Electronics,Headphones,4,1521.53,6086.12,1509.18,North
+1384,03-09-2025,Rohit Reddy,Home & Kitchen,Mixer,3,3407.29,10221.87,2095.67,North
+1385,01-03-2025,Divya Rao,Furniture,Desk,3,8215.59,24646.77,4306.14,West
+1386,09-07-2025,Nikhil Gupta,Home & Kitchen,Kettle,1,1439.72,1439.72,226.76,South
+1387,18-05-2025,Rakesh Sharma,Home & Kitchen,Mixer,3,3161.43,9484.29,1258.38,South
+1388,29-10-2025,Meera Verma,Electronics,Headphones,3,1592.45,4777.35,777.74,North
+1389,01-09-2025,Rakesh Kumar,Home & Kitchen,Storage Set,4,983.81,3935.24,855.57,West
+1390,15-09-2025,Rakesh Verma,Clothing,T-Shirt,4,540.28,2161.12,481.63,South
+1391,19-04-2025,Rohit Patel,Electronics,Smartwatch,2,3814.34,7628.68,865.34,North
+1392,17-03-2025,Aditi Singh,Home & Kitchen,Mixer,4,3009.23,12036.92,2943.18,East
+1393,22-05-2025,Sai Mehta,Electronics,Headphones,4,1516.91,6067.64,1155.34,North
+1394,26-10-2025,Sneha Reddy,Home & Kitchen,Mixer,4,2975.77,11903.08,2301.09,North
+1395,02-12-2025,Neha Nair,Clothing,Hoodie,3,2043.6,6130.8,814.34,West
+1396,15-12-2025,Nikhil Sharma,Electronics,Mouse,3,686.42,2059.26,419.37,West
+1397,10-07-2025,Rahul Gupta,Clothing,Jeans,1,1678.64,1678.64,443.44,East
+1398,27-04-2025,Kiran Singh,Clothing,Jacket,4,3000.61,12002.44,2604.17,West
+1399,15-08-2025,Rohit Rao,Clothing,Jacket,4,2858.79,11435.16,1119.01,West
+1400,30-12-2025,Sai Rao,Clothing,T-Shirt,5,529.15,2645.75,246.38,South
+1401,30-01-2025,Meera Sharma,Electronics,Mouse,2,752.53,1505.06,180.83,West
+1402,16-09-2025,Nikhil Reddy,Electronics,Keyboard,2,1145.75,2291.5,560.73,North
+1403,31-08-2025,Rakesh Verma,Furniture,Bookshelf,4,5297.81,21191.24,2447.94,East
+1404,26-05-2025,Rahul Rao,Clothing,Jeans,3,1679.67,5039.01,1097.35,North
+1405,13-12-2025,Rohit Singh,Furniture,Lamp,2,1928.56,3857.12,807.97,West
+1406,04-11-2025,Rahul Kumar,Electronics,Headphones,4,1623.45,6493.8,1360.28,East
+1407,24-08-2025,Vikram Kumar,Clothing,Jacket,4,3021.47,12085.88,3025.3,West
+1408,19-09-2025,Pooja Verma,Clothing,Hoodie,5,1860.92,9304.6,934.76,East
+1409,24-11-2025,Aditya Singh,Clothing,T-Shirt,4,456.38,1825.52,506.9,East
+1410,30-01-2025,Aditi Rao,Clothing,Jeans,2,1605.53,3211.06,411.21,East
+1411,03-08-2025,Nikhil Rao,Furniture,Chair,4,4947.72,19790.88,2610.13,North
+1412,01-09-2025,Pooja Verma,Furniture,Bookshelf,2,5393.77,10787.54,2240.17,East
+1413,13-05-2025,Ishita Patel,Furniture,Lamp,2,1725.76,3451.52,601.1,East
+1414,04-08-2025,Aditya Gupta,Electronics,Mouse,3,661.27,1983.81,504.46,East
+1415,26-10-2025,Rakesh Nair,Clothing,Shirt,1,1192.93,1192.93,302.14,North
+1416,29-09-2025,Divya Rao,Home & Kitchen,Cookware Set,5,3880.65,19403.25,4193.81,North
+1417,23-08-2025,Kiran Gupta,Furniture,Desk,2,7264,14528,4030.62,South
+1418,21-11-2025,Priya Sharma,Electronics,Smartwatch,3,3591.72,10775.16,1243.07,West
+1419,15-02-2025,Kiran Nair,Clothing,Jeans,2,1624.41,3248.82,362.85,West
+1420,20-01-2025,Ishita Kumar,Home & Kitchen,Toaster,4,2295.44,9181.76,1438.44,East
+1421,17-11-2025,Meera Kumar,Electronics,Keyboard,5,1125.74,5628.7,1212.14,East
+1422,27-03-2025,Arjun Sharma,Clothing,Jeans,1,1562.74,1562.74,309.01,East
+1423,18-12-2025,Kiran Gupta,Clothing,Shirt,5,1223.13,6115.65,902.47,West
+1424,26-07-2025,Rahul Kumar,Clothing,Jeans,2,1743.39,3486.78,919.26,South
+1425,07-07-2025,Priya Rao,Furniture,Desk,1,7634.54,7634.54,868.79,East
+1426,11-01-2025,Priya Reddy,Electronics,Speaker,1,2271.27,2271.27,478.59,West
+1427,20-03-2025,Rohit Sharma,Home & Kitchen,Toaster,1,2119.86,2119.86,370.72,East
+1428,12-03-2025,Kavya Reddy,Home & Kitchen,Mixer,5,3052.79,15263.95,3069.99,North
+1429,15-05-2025,Sai Kumar,Clothing,T-Shirt,1,499.77,499.77,100.85,East
+1430,17-04-2025,Neha Gupta,Home & Kitchen,Kettle,2,1271.03,2542.06,455.72,South
+1431,09-12-2025,Neha Patel,Electronics,Headphones,1,1622.06,1622.06,400.72,North
+1432,01-06-2025,Vikram Mehta,Electronics,Headphones,3,1543.3,4629.9,793.33,North
+1433,13-12-2025,Aditya Rao,Electronics,Mouse,1,749.31,749.31,113.93,North
+1434,29-03-2025,Aditya Gupta,Electronics,Headphones,1,1605.6,1605.6,341.46,West
+1435,25-07-2025,Nikhil Mehta,Clothing,T-Shirt,3,531.5,1594.5,185.88,East
+1436,27-02-2025,Kiran Sharma,Home & Kitchen,Toaster,4,2162.52,8650.08,2070.67,South
+1437,13-08-2025,Ananya Nair,Electronics,Smartwatch,5,3487.87,17439.35,3379.55,West
+1438,08-03-2025,Neha Mehta,Clothing,Hoodie,1,2037.78,2037.78,521.65,North
+1439,07-01-2025,Sai Nair,Home & Kitchen,Toaster,1,1916.6,1916.6,404.39,South
+1440,10-08-2025,Meera Mehta,Clothing,Hoodie,5,1971.53,9857.65,2007.49,East
+1441,06-01-2025,Ananya Verma,Home & Kitchen,Cookware Set,5,4529.33,22646.65,4587.82,West
+1442,19-06-2025,Vikram Sharma,Home & Kitchen,Cookware Set,1,4411.2,4411.2,635.77,South
+1443,21-10-2025,Varun Reddy,Home & Kitchen,Toaster,2,1923.11,3846.22,649.39,West
+1444,10-01-2025,Sneha Rao,Home & Kitchen,Kettle,1,1534.59,1534.59,351.49,West
+1445,06-11-2025,Aditi Singh,Electronics,Speaker,5,1980.07,9900.35,972.01,South
+1446,21-08-2025,Aditya Verma,Home & Kitchen,Kettle,3,1491.09,4473.27,1088.43,West
+1447,02-01-2025,Aditya Gupta,Clothing,Shirt,1,1103.38,1103.38,233.68,East
+1448,29-07-2025,Sneha Singh,Clothing,T-Shirt,1,539.69,539.69,96.33,South
+1449,08-04-2025,Aditya Reddy,Furniture,Chair,4,4244.03,16976.12,4157.64,West
+1450,04-12-2025,Rakesh Verma,Electronics,Speaker,1,2319.74,2319.74,394.59,South
+1451,10-08-2025,Rakesh Mehta,Home & Kitchen,Mixer,5,3351.18,16755.9,3194.43,South
+1452,14-06-2025,Sai Rao,Furniture,Desk,1,7331.11,7331.11,1467.02,West
+1453,20-08-2025,Kiran Patel,Furniture,Bookshelf,4,5682.14,22728.56,6229.86,West
+1454,20-11-2025,Rohit Kumar,Clothing,Hoodie,3,1980.51,5941.53,1587,South
+1455,02-04-2025,Sai Verma,Clothing,Jacket,2,3069.55,6139.1,1289.32,East
+1456,08-12-2025,Kavya Verma,Electronics,Keyboard,5,1195.29,5976.45,1160.19,East
+1457,28-01-2025,Priya Kumar,Home & Kitchen,Mixer,5,2948.14,14740.7,2302.12,East
+1458,01-06-2025,Rohit Verma,Furniture,Bookshelf,3,4832.29,14496.87,1339.61,North
+1459,15-10-2025,Meera Verma,Clothing,Shirt,1,1227.87,1227.87,264.12,West
+1460,15-07-2025,Nikhil Rao,Furniture,Lamp,3,1869.46,5608.38,501.37,East
+1461,15-08-2025,Meera Gupta,Electronics,Headphones,3,1410.93,4232.79,1074.16,South
+1462,06-04-2025,Ananya Verma,Furniture,Bookshelf,4,4864.52,19458.08,4213.29,North
+1463,24-03-2025,Rakesh Singh,Home & Kitchen,Mixer,4,3058.63,12234.52,1625.33,North
+1464,02-11-2025,Priya Nair,Clothing,Shirt,2,1089.59,2179.18,579.06,East
+1465,12-06-2025,Sai Kumar,Home & Kitchen,Storage Set,5,874.46,4372.3,1035.39,South
+1466,17-02-2025,Pooja Kumar,Electronics,Speaker,2,2163.01,4326.02,810.73,South
+1467,13-11-2025,Sai Mehta,Clothing,Jacket,3,2684.4,8053.2,2174.86,North
+1468,15-11-2025,Meera Sharma,Electronics,Keyboard,4,1137.68,4550.72,948.61,East
+1469,13-01-2025,Sai Gupta,Home & Kitchen,Mixer,4,3044.22,12176.88,2737.3,West
+1470,21-09-2025,Arjun Reddy,Home & Kitchen,Mixer,3,3454.9,10364.7,1228.24,South
+1471,17-12-2025,Kavya Reddy,Electronics,Headphones,2,1551.1,3102.2,728.14,South
+1472,20-01-2025,Arjun Reddy,Home & Kitchen,Mixer,2,2895.2,5790.4,1293.42,North
+1473,13-05-2025,Kavya Rao,Furniture,Bookshelf,5,4753.26,23766.3,5806.67,West
+1474,01-10-2025,Rahul Nair,Home & Kitchen,Toaster,3,1897.09,5691.27,1221.69,North
+1475,18-12-2025,Divya Nair,Electronics,Headphones,3,1628.41,4885.23,494.52,North
+1476,31-08-2025,Ananya Verma,Clothing,Shirt,4,1174.83,4699.32,996.94,South
+1477,02-06-2025,Pooja Sharma,Furniture,Table,5,6233.47,31167.35,6445.69,South
+1478,08-10-2025,Arjun Singh,Electronics,Headphones,1,1521.82,1521.82,241.69,South
+1479,14-03-2025,Ananya Patel,Clothing,Jeans,4,1729.8,6919.2,1731.82,South
+1480,28-01-2025,Ishita Mehta,Clothing,Jeans,1,1498.03,1498.03,359.43,North
+1481,07-09-2025,Aditya Gupta,Clothing,T-Shirt,3,459.82,1379.46,310.54,South
+1482,12-06-2025,Neha Mehta,Furniture,Chair,3,4607.56,13822.68,3594.22,East
+1483,11-06-2025,Kavya Patel,Clothing,Hoodie,2,1924.91,3849.82,588.63,North
+1484,22-05-2025,Pooja Patel,Clothing,Jeans,2,1667.9,3335.8,694.41,East
+1485,10-10-2025,Sneha Patel,Home & Kitchen,Toaster,4,2040.67,8162.68,1151.71,North
+1486,17-11-2025,Arjun Reddy,Clothing,Jeans,5,1502.86,7514.3,1703.56,North
+1487,19-01-2025,Ishita Singh,Electronics,Speaker,5,2158.26,10791.3,2136.76,West
+1488,29-05-2025,Kiran Mehta,Furniture,Bookshelf,4,4912.24,19648.96,4606.29,North
+1489,11-11-2025,Ananya Verma,Home & Kitchen,Kettle,5,1262.97,6314.85,806.89,South
+1490,16-03-2025,Neha Gupta,Home & Kitchen,Cookware Set,2,4255.74,8511.48,1644.1,North
+1491,22-01-2025,Rohit Verma,Furniture,Table,2,5931.72,11863.44,1825.63,East
+1492,29-11-2025,Aditya Reddy,Home & Kitchen,Toaster,4,2260.25,9041,795.44,East
+1493,13-07-2025,Pooja Nair,Clothing,Hoodie,5,1926.66,9633.3,1496.36,North
+1494,26-06-2025,Neha Mehta,Clothing,Shirt,2,1203.93,2407.86,362.57,North
+1495,24-05-2025,Rohit Patel,Furniture,Table,2,6148.99,12297.98,2249.4,South
+1496,28-04-2025,Kavya Gupta,Furniture,Bookshelf,5,5425.99,27129.95,2812.45,North
+1497,30-07-2025,Rahul Kumar,Home & Kitchen,Toaster,4,1978.5,7914,888.34,North
+1498,21-01-2025,Rakesh Patel,Furniture,Lamp,5,1678.01,8390.05,1727.58,North
+1499,16-10-2025,Rahul Singh,Furniture,Bookshelf,2,5217.31,10434.62,1680.93,North
+1500,29-03-2025,Meera Rao,Furniture,Table,5,7140.61,35703.05,9049.31,South
+1501,25-06-2025,Varun Nair,Furniture,Lamp,5,1715.23,8576.15,1928.24,North
+1502,25-09-2025,Sai Rao,Furniture,Table,4,6021.88,24087.52,2006.79,South
+1503,30-09-2025,Sai Reddy,Electronics,Mouse,4,756.23,3024.92,604.87,North
+1504,14-12-2025,Kavya Verma,Home & Kitchen,Cookware Set,5,4233,21165,1698.28,West
+1505,04-09-2025,Nikhil Gupta,Clothing,T-Shirt,5,492.9,2464.5,659.71,North
+1506,12-02-2025,Divya Nair,Home & Kitchen,Cookware Set,3,4180.8,12542.4,1586.65,West
+1507,23-10-2025,Sai Reddy,Clothing,Jeans,1,1666.93,1666.93,396.54,North
+1508,07-08-2025,Rakesh Singh,Home & Kitchen,Cookware Set,3,4123.43,12370.29,1253.32,East
+1509,23-07-2025,Rohit Rao,Home & Kitchen,Storage Set,3,920.14,2760.42,768.39,West
+1510,07-06-2025,Rakesh Gupta,Furniture,Bookshelf,5,5257.11,26285.55,3436.98,West
+1511,24-03-2025,Sneha Kumar,Furniture,Chair,2,4451.94,8903.88,1957.63,West
+1512,24-03-2025,Nikhil Sharma,Clothing,Hoodie,5,1974.88,9874.4,2185.78,North
+1513,24-04-2025,Pooja Reddy,Furniture,Table,5,6415.99,32079.95,2977.54,North
+1514,02-11-2025,Priya Patel,Home & Kitchen,Toaster,5,2165.59,10827.95,1486.61,West
+1515,23-09-2025,Divya Kumar,Home & Kitchen,Mixer,2,3424.36,6848.72,1822.8,North
+1516,02-12-2025,Rahul Patel,Furniture,Lamp,2,1862.65,3725.3,566.05,North
+1517,13-04-2025,Sai Sharma,Clothing,Shirt,3,1240.72,3722.16,599.6,North
+1518,26-10-2025,Pooja Gupta,Electronics,Speaker,3,2299.5,6898.5,1323.29,East
+1519,03-01-2025,Vikram Patel,Furniture,Lamp,2,1783.71,3567.42,573.61,West
+1520,01-03-2025,Sai Singh,Electronics,Speaker,1,2201.39,2201.39,325.79,East
+1521,23-06-2025,Varun Mehta,Home & Kitchen,Toaster,5,2093.12,10465.6,1346.45,North
+1522,23-04-2025,Meera Gupta,Home & Kitchen,Mixer,3,2923.23,8769.69,1812.98,West
+1523,08-05-2025,Divya Reddy,Clothing,Hoodie,5,1713.69,8568.45,2111.57,West
+1524,01-07-2025,Rohit Nair,Clothing,T-Shirt,5,543.14,2715.7,476.09,East
+1525,04-05-2025,Vikram Kumar,Furniture,Desk,4,7855.67,31422.68,3989.81,South
+1526,03-03-2025,Arjun Mehta,Furniture,Desk,5,7284.04,36420.2,8587.44,North
+1527,22-10-2025,Vikram Mehta,Electronics,Smartwatch,3,3584.47,10753.41,1919.14,South
+1528,27-09-2025,Kavya Mehta,Clothing,Shirt,2,1260.04,2520.08,266.24,North
+1529,23-09-2025,Varun Gupta,Clothing,Shirt,2,1189.73,2379.46,247.64,North
+1530,10-11-2025,Vikram Patel,Electronics,Mouse,4,711.34,2845.36,412.83,East
+1531,05-04-2025,Neha Rao,Furniture,Bookshelf,4,5676.87,22707.48,3374.77,South
+1532,03-04-2025,Rakesh Patel,Home & Kitchen,Kettle,3,1499.21,4497.63,611.34,South
+1533,11-04-2025,Kiran Patel,Electronics,Keyboard,2,1213.28,2426.56,609.7,West
+1534,19-11-2025,Sai Verma,Electronics,Mouse,4,699.94,2799.76,781.45,East
+1535,23-07-2025,Sneha Patel,Home & Kitchen,Kettle,3,1417.4,4252.2,823.09,North
+1536,21-06-2025,Vikram Gupta,Furniture,Bookshelf,4,5552.53,22210.12,2204.58,East
+1537,14-12-2025,Aditi Kumar,Clothing,Jacket,1,2750.59,2750.59,413.19,South
+1538,17-08-2025,Arjun Rao,Clothing,Jacket,3,2896.99,8690.97,1542.64,East
+1539,04-08-2025,Aditi Nair,Home & Kitchen,Cookware Set,2,4318.09,8636.18,2294.75,West
+1540,01-12-2025,Divya Singh,Electronics,Headphones,2,1453.09,2906.18,414.7,West
+1541,19-08-2025,Kavya Patel,Clothing,Shirt,3,1259.49,3778.47,695.95,South
+1542,25-12-2025,Arjun Kumar,Electronics,Mouse,2,722.68,1445.36,387.48,South
+1543,08-10-2025,Priya Sharma,Home & Kitchen,Mixer,1,2920.83,2920.83,746.97,West
+1544,19-07-2025,Divya Kumar,Electronics,Headphones,3,1535.43,4606.29,446.18,South
+1545,15-01-2025,Priya Gupta,Clothing,Shirt,2,1111.51,2223.02,550.65,East
+1546,11-03-2025,Ishita Patel,Home & Kitchen,Toaster,5,2282.64,11413.2,2165.19,West
+1547,04-10-2025,Meera Reddy,Home & Kitchen,Storage Set,5,865.74,4328.7,646.85,West
+1548,01-01-2025,Sai Patel,Clothing,Jacket,4,2665.49,10661.96,1500.29,East
+1549,02-09-2025,Divya Sharma,Clothing,Shirt,5,1082,5410,1430.5,West
+1550,07-04-2025,Kavya Verma,Clothing,Hoodie,2,2012.77,4025.54,763.41,West
+1551,13-07-2025,Meera Singh,Home & Kitchen,Cookware Set,2,4380.55,8761.1,1832.81,North
+1552,22-12-2025,Vikram Singh,Home & Kitchen,Cookware Set,5,4422.21,22111.05,5792.89,East
+1553,23-11-2025,Varun Nair,Home & Kitchen,Cookware Set,1,3933.22,3933.22,542.47,West
+1554,26-01-2025,Ishita Sharma,Clothing,Hoodie,4,1781.36,7125.44,597.68,South
+1555,05-01-2025,Meera Reddy,Electronics,Keyboard,3,1110.01,3330.03,558.39,South
+1556,13-09-2025,Pooja Mehta,Electronics,Smartwatch,2,3389.34,6778.68,964.71,North
+1557,06-02-2025,Ishita Mehta,Clothing,T-Shirt,2,455.6,911.2,214.25,South
+1558,08-05-2025,Nikhil Mehta,Furniture,Bookshelf,4,5541.38,22165.52,2313.91,South
+1559,07-12-2025,Rohit Mehta,Electronics,Mouse,4,732.95,2931.8,289.64,West
+1560,09-10-2025,Sai Reddy,Clothing,Jacket,2,2872.33,5744.66,508.04,East
+1561,08-12-2025,Rohit Reddy,Home & Kitchen,Kettle,2,1360.92,2721.84,246.1,South
+1562,03-03-2025,Nikhil Kumar,Home & Kitchen,Kettle,1,1306.86,1306.86,176.71,North
+1563,15-02-2025,Meera Patel,Electronics,Speaker,4,2282.9,9131.6,1013.59,West
+1564,17-11-2025,Priya Sharma,Electronics,Speaker,3,2389.57,7168.71,2002.9,East
+1565,13-10-2025,Pooja Mehta,Furniture,Lamp,1,1665.3,1665.3,210.72,South
+1566,21-01-2025,Neha Mehta,Electronics,Smartwatch,3,3657.08,10971.24,1427.79,East
+1567,28-08-2025,Vikram Nair,Home & Kitchen,Cookware Set,5,3936.77,19683.85,2943.38,South
+1568,05-10-2025,Pooja Mehta,Electronics,Speaker,2,2177.73,4355.46,1062.23,North
+1569,14-11-2025,Meera Gupta,Home & Kitchen,Cookware Set,1,4300.58,4300.58,657.19,North
+1570,20-03-2025,Aditi Singh,Home & Kitchen,Cookware Set,5,4353.91,21769.55,5075.5,East
+1571,23-01-2025,Kiran Patel,Home & Kitchen,Kettle,1,1286.95,1286.95,272.55,North
+1572,25-11-2025,Nikhil Mehta,Furniture,Chair,4,4222.45,16889.8,1458.66,East
+1573,17-04-2025,Neha Reddy,Electronics,Keyboard,2,1225.43,2450.86,230.81,West
+1574,08-07-2025,Priya Nair,Electronics,Keyboard,5,1258.43,6292.15,1623.92,East
+1575,23-09-2025,Sneha Reddy,Electronics,Headphones,3,1373.38,4120.14,507.52,South
+1576,17-11-2025,Ananya Verma,Home & Kitchen,Cookware Set,2,4222,8444,1095.63,West
+1577,07-08-2025,Sneha Patel,Electronics,Speaker,3,2276.78,6830.34,1506.16,South
+1578,04-11-2025,Varun Gupta,Home & Kitchen,Storage Set,3,928.36,2785.08,520.2,East
+1579,15-06-2025,Aditi Kumar,Clothing,Jacket,4,2947.94,11791.76,1958.82,South
+1580,23-07-2025,Rahul Sharma,Home & Kitchen,Storage Set,3,874.8,2624.4,447.41,East
+1581,03-06-2025,Meera Kumar,Electronics,Speaker,2,2417.1,4834.2,678.57,East
+1582,20-10-2025,Kiran Reddy,Electronics,Keyboard,5,1202.71,6013.55,1167.43,North
+1583,26-10-2025,Meera Kumar,Home & Kitchen,Kettle,2,1298.75,2597.5,398.5,East
+1584,09-02-2025,Aditya Mehta,Clothing,T-Shirt,5,489.98,2449.9,645.74,South
+1585,23-10-2025,Nikhil Reddy,Home & Kitchen,Storage Set,1,917.14,917.14,128.47,North
+1586,27-04-2025,Aditi Sharma,Clothing,Jacket,4,2753.25,11013,2792.52,West
+1587,18-03-2025,Aditya Verma,Electronics,Keyboard,5,1089.88,5449.4,1024.41,South
+1588,22-10-2025,Sai Reddy,Furniture,Chair,4,4923.94,19695.76,4541.21,South
+1589,01-09-2025,Rakesh Sharma,Home & Kitchen,Kettle,4,1301.44,5205.76,766.46,West
+1590,08-03-2025,Kiran Mehta,Clothing,T-Shirt,4,500.18,2000.72,469.7,South
+1591,26-09-2025,Meera Kumar,Home & Kitchen,Toaster,5,1972.36,9861.8,2003.91,North
+1592,27-02-2025,Kavya Rao,Clothing,Shirt,3,1244.34,3733.02,728.7,East
+1593,06-06-2025,Ananya Gupta,Clothing,Jeans,3,1550.25,4650.75,981.69,West
+1594,17-12-2025,Pooja Patel,Furniture,Table,1,7051.48,7051.48,893.41,North
+1595,28-05-2025,Rahul Gupta,Electronics,Headphones,2,1634.68,3269.36,867.51,North
+1596,03-10-2025,Rohit Kumar,Clothing,Shirt,4,1085.46,4341.84,528.84,East
+1597,12-07-2025,Rakesh Verma,Home & Kitchen,Storage Set,2,935.11,1870.22,399.58,North
+1598,13-11-2025,Vikram Sharma,Clothing,Jeans,1,1530.88,1530.88,364.1,West
+1599,04-12-2025,Pooja Reddy,Electronics,Headphones,4,1548.11,6192.44,1316.49,North
+1600,30-12-2025,Sneha Gupta,Clothing,Shirt,2,1315.15,2630.3,477.95,West
+1601,31-12-2025,Rahul Sharma,Electronics,Mouse,2,700.09,1400.18,240.27,South
+1602,27-06-2025,Pooja Gupta,Clothing,Jacket,4,2740.3,10961.2,1221.09,East
+1603,18-07-2025,Rahul Verma,Furniture,Lamp,3,1912.28,5736.84,1176.96,East
+1604,14-02-2025,Nikhil Verma,Furniture,Desk,3,8095.76,24287.28,5134,South
+1605,06-11-2025,Aditya Mehta,Home & Kitchen,Cookware Set,5,3908.31,19541.55,5356.48,South
+1606,12-03-2025,Divya Verma,Furniture,Desk,5,7562.03,37810.15,9075.23,South
+1607,13-10-2025,Ishita Reddy,Home & Kitchen,Cookware Set,5,4550.37,22751.85,3264.87,South
+1608,31-07-2025,Kavya Singh,Clothing,Jeans,1,1684.94,1684.94,431.39,West
+1609,10-11-2025,Aditi Singh,Clothing,Jeans,2,1474.17,2948.34,344.81,South
+1610,02-09-2025,Kiran Verma,Furniture,Desk,1,7288.89,7288.89,1586.27,West
+1611,09-04-2025,Meera Sharma,Clothing,Jeans,4,1597.26,6389.04,686.84,West
+1612,14-04-2025,Rohit Reddy,Electronics,Keyboard,4,1133.41,4533.64,971.41,South
+1613,07-05-2025,Kavya Rao,Home & Kitchen,Storage Set,4,933.82,3735.28,946.35,North
+1614,01-11-2025,Ishita Verma,Home & Kitchen,Kettle,4,1431.22,5724.88,1308.1,North
+1615,06-05-2025,Sai Verma,Electronics,Smartwatch,4,3728.91,14915.64,1319.78,West
+1616,26-01-2025,Rohit Singh,Electronics,Speaker,4,2207.1,8828.4,1819.8,West
+1617,10-11-2025,Priya Verma,Home & Kitchen,Kettle,3,1389.18,4167.54,685.53,South
+1618,27-10-2025,Ishita Patel,Home & Kitchen,Toaster,1,2193.51,2193.51,225.13,West
+1619,31-12-2025,Rohit Mehta,Home & Kitchen,Kettle,4,1266.98,5067.92,865.28,North
+1620,28-02-2025,Varun Gupta,Clothing,Jacket,2,2922.29,5844.58,611.98,North
+1621,14-07-2025,Priya Patel,Home & Kitchen,Storage Set,5,980.96,4904.8,763.85,East
+1622,03-08-2025,Divya Singh,Furniture,Desk,2,7018.3,14036.6,3121.87,West
+1623,02-01-2025,Aditi Singh,Clothing,Jeans,1,1727.53,1727.53,470.04,North
+1624,10-09-2025,Meera Kumar,Home & Kitchen,Toaster,4,2118.27,8473.08,687.59,West
+1625,06-05-2025,Ishita Singh,Home & Kitchen,Toaster,4,1923.35,7693.4,1538.84,South
+1626,16-03-2025,Priya Nair,Electronics,Mouse,2,637.71,1275.42,191.06,East
+1627,24-03-2025,Divya Nair,Clothing,T-Shirt,1,460.89,460.89,128.47,South
+1628,03-06-2025,Aditya Gupta,Home & Kitchen,Storage Set,3,977.67,2933.01,289.27,West
+1629,04-03-2025,Vikram Gupta,Electronics,Smartwatch,5,3195.45,15977.25,2782.65,West
+1630,19-11-2025,Sai Reddy,Furniture,Desk,5,6837.28,34186.4,6641.51,West
+1631,22-10-2025,Aditi Gupta,Clothing,Shirt,5,1283.47,6417.35,846.65,South
+1632,09-11-2025,Meera Singh,Home & Kitchen,Storage Set,4,898.65,3594.6,416.91,South
+1633,17-04-2025,Aditi Rao,Electronics,Headphones,1,1489.47,1489.47,356.5,West
+1634,06-01-2025,Rohit Singh,Electronics,Keyboard,3,1214.5,3643.5,756.03,East
+1635,04-01-2025,Sneha Gupta,Electronics,Keyboard,3,1201.61,3604.83,521.92,East
+1636,10-04-2025,Aditya Gupta,Home & Kitchen,Storage Set,5,982.82,4914.1,1210.88,West
+1637,02-10-2025,Aditya Mehta,Home & Kitchen,Mixer,2,3188.16,6376.32,1309.95,West
+1638,12-10-2025,Ishita Sharma,Electronics,Speaker,3,2228.57,6685.71,1441.7,South
+1639,16-01-2025,Aditya Rao,Clothing,Jacket,1,3062.98,3062.98,416.85,South
+1640,07-06-2025,Aditya Sharma,Home & Kitchen,Cookware Set,5,3878.15,19390.75,4585.31,East
+1641,04-06-2025,Rohit Verma,Home & Kitchen,Mixer,4,3441.31,13765.24,2124.21,East
+1642,17-02-2025,Varun Verma,Furniture,Chair,3,4756.45,14269.35,3361.26,North
+1643,26-09-2025,Divya Gupta,Home & Kitchen,Storage Set,2,844.24,1688.48,446.99,South
+1644,18-07-2025,Sai Reddy,Electronics,Speaker,2,2070.28,4140.56,361.51,North
+1645,24-01-2025,Sneha Verma,Clothing,T-Shirt,5,537.19,2685.95,393.92,East
+1646,13-04-2025,Rohit Singh,Electronics,Speaker,3,2261.09,6783.27,827.35,East
+1647,28-02-2025,Rahul Nair,Clothing,Shirt,1,1145.44,1145.44,127.72,North
+1648,27-12-2025,Divya Nair,Furniture,Lamp,3,1817.77,5453.31,731.89,South
+1649,16-08-2025,Priya Patel,Furniture,Chair,3,4601.94,13805.82,2039.78,North
+1650,20-07-2025,Ananya Nair,Home & Kitchen,Mixer,1,3125.5,3125.5,303.87,West
+1651,10-12-2025,Ishita Reddy,Clothing,Jacket,3,2977.77,8933.31,1988.37,West
+1652,26-11-2025,Varun Mehta,Furniture,Chair,4,4137.54,16550.16,2351.42,South
+1653,04-04-2025,Aditya Gupta,Furniture,Desk,5,7137.08,35685.4,5448.8,West
+1654,25-08-2025,Ananya Singh,Home & Kitchen,Mixer,1,3184.21,3184.21,478.55,East
+1655,24-02-2025,Aditya Verma,Furniture,Lamp,1,1766.05,1766.05,393.57,North
+1656,14-11-2025,Meera Verma,Clothing,Hoodie,4,1862.31,7449.24,1211.9,South
+1657,30-10-2025,Kavya Rao,Home & Kitchen,Toaster,1,2033.1,2033.1,493.6,East
+1658,07-09-2025,Sneha Nair,Furniture,Desk,1,7859.05,7859.05,1747.71,West
+1659,27-07-2025,Arjun Nair,Clothing,Hoodie,1,2022.37,2022.37,233.05,North
+1660,22-04-2025,Kiran Nair,Home & Kitchen,Kettle,4,1440.6,5762.4,531.85,North
+1661,23-10-2025,Varun Kumar,Furniture,Desk,4,7546.88,30187.52,4769.52,South
+1662,11-08-2025,Pooja Reddy,Clothing,Jacket,5,2964.83,14824.15,3200.71,North
+1663,28-01-2025,Rahul Verma,Home & Kitchen,Cookware Set,3,3832.42,11497.26,2991.76,East
+1664,21-07-2025,Aditya Rao,Electronics,Keyboard,1,1136.46,1136.46,250.53,West
+1665,13-03-2025,Rohit Verma,Home & Kitchen,Toaster,5,1978.71,9893.55,1134.61,West
+1666,06-03-2025,Kiran Sharma,Clothing,Shirt,2,1149.23,2298.46,585.07,North
+1667,11-03-2025,Arjun Patel,Electronics,Mouse,4,722.11,2888.44,794.31,West
+1668,06-08-2025,Ishita Mehta,Home & Kitchen,Storage Set,4,922.18,3688.72,630.32,West
+1669,13-09-2025,Meera Verma,Clothing,Jeans,2,1575.93,3151.86,256.83,East
+1670,18-10-2025,Neha Gupta,Home & Kitchen,Storage Set,5,876.05,4380.25,1207.4,North
+1671,24-05-2025,Varun Verma,Home & Kitchen,Mixer,2,3347.32,6694.64,1240.39,North
+1672,09-12-2025,Arjun Verma,Electronics,Mouse,4,718.29,2873.16,611.26,East
+1673,20-09-2025,Neha Nair,Electronics,Keyboard,5,1266.85,6334.25,1100.73,East
+1674,02-11-2025,Divya Nair,Home & Kitchen,Kettle,3,1340.98,4022.94,350.26,East
+1675,30-05-2025,Aditi Sharma,Electronics,Smartwatch,5,3268.36,16341.8,1476.06,East
+1676,23-05-2025,Vikram Patel,Home & Kitchen,Mixer,2,3203.58,6407.16,1603.64,East
+1677,30-10-2025,Kiran Mehta,Clothing,Jacket,1,2935.2,2935.2,589.28,East
+1678,17-01-2025,Aditya Reddy,Furniture,Bookshelf,2,5184.32,10368.64,2487.17,South
+1679,14-08-2025,Ananya Kumar,Furniture,Table,4,6851.48,27405.92,3496.71,East
+1680,01-09-2025,Divya Mehta,Electronics,Keyboard,1,1092.61,1092.61,188.81,South
+1681,11-08-2025,Rahul Singh,Home & Kitchen,Toaster,4,2000.3,8001.2,1488.93,West
+1682,30-09-2025,Pooja Rao,Home & Kitchen,Kettle,5,1451.21,7256.05,640.01,East
+1683,27-10-2025,Nikhil Mehta,Clothing,Jacket,3,2969.3,8907.9,1167.55,South
+1684,10-06-2025,Ishita Sharma,Furniture,Lamp,3,1863.98,5591.94,1558.15,North
+1685,17-08-2025,Pooja Kumar,Electronics,Headphones,4,1379.31,5517.24,556.04,East
+1686,01-11-2025,Rohit Nair,Clothing,Jeans,1,1447.58,1447.58,142.42,North
+1687,28-11-2025,Rakesh Patel,Electronics,Headphones,5,1388.97,6944.85,1467.3,North
+1688,24-11-2025,Varun Singh,Furniture,Bookshelf,3,5165.63,15496.89,4141.33,West
+1689,01-02-2025,Nikhil Rao,Clothing,Jacket,2,2957.21,5914.42,801.15,East
+1690,13-04-2025,Aditi Rao,Electronics,Keyboard,3,1122.7,3368.1,316.2,South
+1691,11-11-2025,Sneha Mehta,Home & Kitchen,Mixer,2,3226,6452,1072.65,East
+1692,17-08-2025,Rahul Mehta,Electronics,Headphones,1,1371.12,1371.12,309.2,South
+1693,20-07-2025,Rakesh Sharma,Electronics,Headphones,4,1429.93,5719.72,1258.4,West
+1694,05-02-2025,Ishita Kumar,Home & Kitchen,Toaster,4,2244.5,8978,2120.49,North
+1695,03-07-2025,Aditya Singh,Home & Kitchen,Toaster,1,2128.24,2128.24,568.26,West
+1696,11-02-2025,Varun Singh,Electronics,Headphones,3,1510.39,4531.17,1233.32,South
+1697,03-06-2025,Nikhil Reddy,Furniture,Lamp,1,1968.3,1968.3,417.57,East
+1698,09-04-2025,Rahul Nair,Home & Kitchen,Mixer,4,3350.61,13402.44,1447.31,South
+1699,13-09-2025,Ishita Mehta,Home & Kitchen,Toaster,1,2222.95,2222.95,463.89,North
+1700,27-07-2025,Sneha Kumar,Electronics,Keyboard,1,1161.05,1161.05,260.31,West
+1701,14-03-2025,Neha Sharma,Furniture,Lamp,2,1952.93,3905.86,341.28,West
+1702,07-06-2025,Sneha Mehta,Electronics,Mouse,2,632.01,1264.02,261.06,South
+1703,23-04-2025,Arjun Kumar,Electronics,Headphones,1,1499.14,1499.14,359.55,West
+1704,07-10-2025,Kiran Gupta,Clothing,Shirt,3,1108.99,3326.97,721.35,South
+1705,14-03-2025,Kavya Patel,Electronics,Speaker,2,2127.62,4255.24,443.18,East
+1706,21-02-2025,Aditi Rao,Furniture,Table,2,7053.38,14106.76,1243.37,South
+1707,15-02-2025,Rakesh Singh,Electronics,Smartwatch,1,3154.44,3154.44,365.54,West
+1708,19-08-2025,Kavya Kumar,Home & Kitchen,Cookware Set,2,3900.19,7800.38,1046.73,South
+1709,15-02-2025,Divya Gupta,Electronics,Speaker,2,2295.57,4591.14,929.29,West
+1710,18-02-2025,Aditi Gupta,Electronics,Speaker,2,2064.44,4128.88,1145.02,South
+1711,18-03-2025,Neha Mehta,Home & Kitchen,Cookware Set,3,3824.58,11473.74,1176.47,South
+1712,11-08-2025,Vikram Gupta,Furniture,Chair,1,4630.37,4630.37,634.42,West
+1713,15-01-2025,Neha Verma,Electronics,Headphones,1,1627.46,1627.46,187.45,North
+1714,12-04-2025,Aditya Kumar,Electronics,Mouse,4,712.98,2851.92,414.08,North
+1715,13-04-2025,Nikhil Kumar,Clothing,Jeans,1,1515.88,1515.88,246.36,North
+1716,21-04-2025,Aditi Mehta,Home & Kitchen,Storage Set,4,819.78,3279.12,548.18,South
+1717,03-07-2025,Vikram Kumar,Home & Kitchen,Kettle,2,1388.17,2776.34,329.92,East
+1718,27-08-2025,Varun Rao,Furniture,Chair,5,4103.69,20518.45,2201.64,South
+1719,23-11-2025,Aditi Patel,Clothing,Jeans,3,1633.16,4899.48,1165.63,South
+1720,30-10-2025,Neha Mehta,Electronics,Smartwatch,5,3492.45,17462.25,4874.29,East
+1721,24-04-2025,Rakesh Patel,Electronics,Smartwatch,2,3323.48,6646.96,1109.04,North
+1722,16-09-2025,Priya Rao,Home & Kitchen,Mixer,1,3514.42,3514.42,796.7,West
+1723,07-01-2025,Kavya Kumar,Home & Kitchen,Mixer,4,3196.98,12787.92,1235.55,South
+1724,03-09-2025,Divya Patel,Clothing,Jacket,2,2882.68,5765.36,565.85,West
+1725,27-07-2025,Ananya Gupta,Electronics,Smartwatch,4,3690.28,14761.12,3761.72,West
+1726,17-01-2025,Divya Rao,Electronics,Headphones,4,1618.03,6472.12,948.69,East
+1727,29-01-2025,Sai Gupta,Furniture,Chair,5,4842.76,24213.8,5500.22,North
+1728,07-07-2025,Ananya Verma,Electronics,Smartwatch,3,3475.75,10427.25,919.42,North
+1729,02-09-2025,Rakesh Kumar,Furniture,Desk,3,7107.95,21323.85,2190.21,South
+1730,28-01-2025,Arjun Gupta,Clothing,Jacket,3,2802,8406,1383.51,East
+1731,30-12-2025,Ishita Verma,Home & Kitchen,Toaster,5,2111.21,10556.05,1103.55,East
+1732,03-02-2025,Rohit Mehta,Home & Kitchen,Storage Set,3,953.98,2861.94,770.07,North
+1733,25-02-2025,Ananya Singh,Electronics,Smartwatch,2,3351.86,6703.72,1818.89,North
+1734,18-11-2025,Rahul Singh,Furniture,Table,2,6987.49,13974.98,2573.32,West
+1735,11-01-2025,Divya Kumar,Furniture,Table,3,6396.17,19188.51,4366.19,North
+1736,25-06-2025,Aditya Mehta,Electronics,Mouse,5,720.25,3601.25,584.62,West
+1737,29-03-2025,Vikram Kumar,Home & Kitchen,Kettle,5,1296.95,6484.75,1542.53,West
+1738,27-03-2025,Aditi Patel,Clothing,Jacket,1,2603.07,2603.07,356.3,East
+1739,12-06-2025,Rakesh Patel,Furniture,Desk,2,6991.88,13983.76,1445.69,West
+1740,07-12-2025,Aditya Gupta,Clothing,Jacket,2,2634.89,5269.78,1166.87,South
+1741,04-03-2025,Rahul Rao,Clothing,Shirt,5,1314.11,6570.55,1226.91,West
+1742,07-10-2025,Sai Gupta,Furniture,Table,3,6052.87,18158.61,4976,East
+1743,15-08-2025,Aditya Reddy,Home & Kitchen,Kettle,5,1446.73,7233.65,1735.46,West
+1744,13-11-2025,Meera Mehta,Electronics,Mouse,5,646.36,3231.8,274.57,East
+1745,27-09-2025,Meera Singh,Electronics,Keyboard,1,1225.96,1225.96,145.93,South
+1746,14-02-2025,Sai Rao,Electronics,Headphones,5,1604.84,8024.2,1728.51,South
+1747,08-12-2025,Pooja Rao,Home & Kitchen,Kettle,5,1429.42,7147.1,1920.29,South
+1748,29-06-2025,Divya Mehta,Home & Kitchen,Kettle,4,1364.39,5457.56,747.3,North
+1749,06-08-2025,Kavya Patel,Furniture,Table,4,6894.79,27579.16,3798.39,North
+1750,21-06-2025,Arjun Nair,Furniture,Desk,3,7461.92,22385.76,5674.91,West
+1751,31-03-2025,Ishita Mehta,Electronics,Headphones,4,1541.64,6166.56,830.42,South
+1752,04-06-2025,Rakesh Singh,Furniture,Desk,4,7184.19,28736.76,5118.51,West
+1753,03-06-2025,Neha Reddy,Home & Kitchen,Cookware Set,1,4444.62,4444.62,492.49,East
+1754,15-01-2025,Sneha Singh,Home & Kitchen,Cookware Set,4,4541.71,18166.84,3796.09,West
+1755,13-05-2025,Neha Reddy,Electronics,Speaker,3,2235.67,6707.01,1295.22,East
+1756,25-08-2025,Kiran Gupta,Electronics,Keyboard,2,1219.6,2439.2,266.43,South
+1757,02-07-2025,Priya Singh,Electronics,Keyboard,3,1180.68,3542.04,929.51,East
+1758,18-02-2025,Aditi Patel,Electronics,Speaker,2,2317.23,4634.46,540.61,East
+1759,19-02-2025,Ishita Nair,Clothing,Jacket,3,2903.85,8711.55,1896.24,East
+1760,06-09-2025,Kavya Gupta,Furniture,Chair,2,4516.35,9032.7,1396.48,South
+1761,14-10-2025,Aditi Verma,Electronics,Mouse,2,700.47,1400.94,345.07,North
+1762,09-01-2025,Neha Gupta,Home & Kitchen,Toaster,1,1938.96,1938.96,206.01,East
+1763,25-06-2025,Ananya Singh,Clothing,Jeans,4,1724.71,6898.84,1376.52,North
+1764,27-04-2025,Divya Patel,Electronics,Mouse,2,749.95,1499.9,162.7,South
+1765,09-02-2025,Rahul Mehta,Furniture,Chair,4,4671.74,18686.96,4425.18,West
+1766,31-10-2025,Priya Mehta,Electronics,Mouse,1,634.59,634.59,134.51,North
+1767,19-02-2025,Sneha Nair,Clothing,T-Shirt,1,480.16,480.16,39.4,South
+1768,23-05-2025,Rakesh Gupta,Furniture,Desk,3,6793.89,20381.67,2223.87,East
+1769,20-02-2025,Rakesh Sharma,Furniture,Lamp,5,1707.06,8535.3,1656.25,South
+1770,20-02-2025,Rohit Verma,Furniture,Bookshelf,2,5617.73,11235.46,2105.81,West
+1771,03-04-2025,Pooja Rao,Clothing,Hoodie,2,1877.07,3754.14,1019.44,West
+1772,10-06-2025,Sneha Mehta,Furniture,Lamp,2,1766.73,3533.46,820.76,North
+1773,21-01-2025,Arjun Gupta,Furniture,Table,3,6766.15,20298.45,3885.66,West
+1774,18-12-2025,Varun Kumar,Electronics,Smartwatch,3,3469.86,10409.58,2365.42,West
+1775,01-09-2025,Pooja Patel,Clothing,Shirt,2,1285.63,2571.26,665.83,North
+1776,13-02-2025,Sneha Patel,Home & Kitchen,Mixer,4,3160.36,12641.44,2676.31,West
+1777,28-03-2025,Arjun Gupta,Home & Kitchen,Storage Set,1,943.46,943.46,243.87,South
+1778,30-04-2025,Kavya Mehta,Clothing,Jeans,5,1710.09,8550.45,1375.41,East
+1779,27-07-2025,Neha Verma,Clothing,Shirt,3,1194.2,3582.6,718.79,East
+1780,29-04-2025,Kiran Sharma,Furniture,Table,1,6008.85,6008.85,1068.78,North
+1781,15-07-2025,Aditi Gupta,Electronics,Headphones,4,1553.43,6213.72,1705.13,South
+1782,24-09-2025,Neha Mehta,Clothing,Hoodie,5,1746.61,8733.05,832.29,South
+1783,04-10-2025,Ishita Sharma,Clothing,Shirt,4,1201.15,4804.6,905.61,North
+1784,15-08-2025,Varun Sharma,Home & Kitchen,Mixer,4,3168.07,12672.28,3175.35,North
+1785,09-08-2025,Kiran Singh,Furniture,Lamp,3,1938.49,5815.47,656.15,West
+1786,17-12-2025,Ishita Nair,Home & Kitchen,Mixer,5,3312.02,16560.1,3511,West
+1787,11-09-2025,Rakesh Rao,Home & Kitchen,Storage Set,2,901.2,1802.4,285.28,East
+1788,07-07-2025,Pooja Nair,Clothing,Jacket,1,2535.76,2535.76,225.74,North
+1789,30-07-2025,Pooja Sharma,Clothing,Shirt,1,1182.76,1182.76,329.27,South
+1790,03-02-2025,Divya Reddy,Furniture,Desk,3,7638.8,22916.4,6005.88,East
+1791,05-08-2025,Rakesh Verma,Furniture,Chair,5,4343.51,21717.55,3739.37,West
+1792,13-07-2025,Rakesh Rao,Clothing,T-Shirt,4,508.8,2035.2,564.06,East
+1793,12-09-2025,Sai Gupta,Electronics,Smartwatch,1,3633.6,3633.6,440.33,South
+1794,08-02-2025,Ishita Kumar,Clothing,Jacket,4,2632.98,10531.92,2181.04,East
+1795,26-04-2025,Aditi Reddy,Clothing,T-Shirt,3,549.62,1648.86,264.49,North
+1796,07-08-2025,Rohit Gupta,Clothing,Jacket,1,2837.2,2837.2,528.32,North
+1797,13-04-2025,Kavya Rao,Clothing,Hoodie,3,1874.51,5623.53,1057.16,East
+1798,22-09-2025,Ananya Nair,Home & Kitchen,Storage Set,2,968.56,1937.12,398.21,West
+1799,11-11-2025,Kavya Nair,Furniture,Table,3,7068.31,21204.93,3955.65,North
+1800,17-12-2025,Divya Rao,Furniture,Bookshelf,4,4833.65,19334.6,2128.63,West
+1801,27-05-2025,Ananya Singh,Clothing,T-Shirt,2,534.6,1069.2,142.62,South
+1802,08-06-2025,Varun Mehta,Home & Kitchen,Cookware Set,1,3905.97,3905.97,334.12,West
+1803,13-05-2025,Vikram Verma,Home & Kitchen,Mixer,2,2981.99,5963.98,639.85,South
+1804,10-06-2025,Aditi Singh,Electronics,Smartwatch,1,3188.73,3188.73,826.84,North
+1805,13-03-2025,Meera Reddy,Home & Kitchen,Kettle,1,1371.13,1371.13,339.99,North
+1806,10-06-2025,Aditya Nair,Clothing,Shirt,1,1137.14,1137.14,118.78,West
+1807,21-05-2025,Varun Rao,Furniture,Table,2,6037.56,12075.12,1389.01,East
+1808,12-06-2025,Ishita Rao,Electronics,Smartwatch,5,3412.29,17061.45,4602.19,West
+1809,07-06-2025,Rahul Nair,Furniture,Bookshelf,2,5057.52,10115.04,2257.01,North
+1810,25-12-2025,Pooja Reddy,Electronics,Mouse,3,707.38,2122.14,301.03,South
+1811,11-05-2025,Divya Reddy,Home & Kitchen,Toaster,1,2272.11,2272.11,360.35,South
+1812,26-11-2025,Kavya Sharma,Clothing,Jeans,2,1733.09,3466.18,714.97,East
+1813,20-06-2025,Kavya Reddy,Electronics,Smartwatch,4,3665.86,14663.44,3890.2,South
+1814,08-10-2025,Aditya Mehta,Clothing,Hoodie,1,1843.71,1843.71,369.52,North
+1815,25-07-2025,Rohit Singh,Electronics,Mouse,4,740.74,2962.96,317.68,East
+1816,29-11-2025,Kiran Nair,Electronics,Headphones,2,1424.88,2849.76,634.68,West
+1817,30-03-2025,Rakesh Gupta,Clothing,Shirt,4,1289.64,5158.56,550.43,East
+1818,13-07-2025,Rakesh Kumar,Furniture,Chair,4,4380.84,17523.36,2780.94,North
+1819,25-08-2025,Rohit Singh,Electronics,Speaker,5,2255.72,11278.6,2947.88,South
+1820,15-02-2025,Pooja Patel,Electronics,Smartwatch,5,3450.23,17251.15,2277.7,North
+1821,11-12-2025,Neha Reddy,Electronics,Speaker,4,2320.28,9281.12,2465.59,South
+1822,08-03-2025,Kavya Kumar,Furniture,Desk,3,7181.94,21545.82,3853.12,South
+1823,15-01-2025,Divya Singh,Clothing,Jeans,4,1497.72,5990.88,1428.78,South
+1824,13-02-2025,Rahul Mehta,Home & Kitchen,Cookware Set,3,4269.64,12808.92,2682.79,South
+1825,02-11-2025,Vikram Reddy,Clothing,Shirt,2,1251.2,2502.4,554.76,North
+1826,01-07-2025,Aditi Nair,Electronics,Headphones,3,1629.32,4887.96,851.42,North
+1827,22-07-2025,Pooja Patel,Electronics,Keyboard,5,1228.72,6143.6,863.18,North
+1828,28-08-2025,Kiran Reddy,Furniture,Bookshelf,2,5203.9,10407.8,2769.16,East
+1829,07-03-2025,Neha Singh,Home & Kitchen,Cookware Set,3,3878.15,11634.45,1033.52,East
+1830,16-05-2025,Sai Gupta,Home & Kitchen,Kettle,3,1431.62,4294.86,997.75,West
+1831,03-12-2025,Varun Sharma,Furniture,Bookshelf,4,5474.22,21896.88,2414.2,South
+1832,25-03-2025,Varun Rao,Furniture,Chair,2,4214.83,8429.66,1467.18,North
+1833,06-09-2025,Varun Mehta,Home & Kitchen,Mixer,4,3108.17,12432.68,2757.64,North
+1834,03-04-2025,Ananya Verma,Furniture,Chair,3,4134.22,12402.66,3145.74,East
+1835,02-08-2025,Arjun Kumar,Furniture,Lamp,1,1809.37,1809.37,351.3,West
+1836,04-03-2025,Nikhil Gupta,Electronics,Keyboard,1,1148.23,1148.23,317.22,North
+1837,04-12-2025,Neha Mehta,Clothing,Jeans,1,1465.94,1465.94,360.83,East
+1838,16-06-2025,Rakesh Patel,Electronics,Keyboard,1,1237.48,1237.48,334.34,South
+1839,08-10-2025,Aditi Rao,Electronics,Keyboard,3,1271.56,3814.68,872.65,North
+1840,24-07-2025,Arjun Sharma,Home & Kitchen,Kettle,2,1327.22,2654.44,621.6,South
+1841,01-12-2025,Kiran Reddy,Furniture,Table,4,6220.42,24881.68,5735.52,East
+1842,03-07-2025,Sneha Gupta,Home & Kitchen,Toaster,3,2269.57,6808.71,1366.53,South
+1843,05-08-2025,Arjun Rao,Home & Kitchen,Toaster,4,2090.1,8360.4,1610.31,East
+1844,26-08-2025,Meera Patel,Furniture,Table,4,5970.83,23883.32,4362.73,West
+1845,02-09-2025,Divya Patel,Electronics,Keyboard,4,1184.97,4739.88,1239.2,South
+1846,10-10-2025,Arjun Sharma,Clothing,Jeans,5,1576.87,7884.35,1527.25,North
+1847,10-05-2025,Pooja Singh,Home & Kitchen,Toaster,1,2085.16,2085.16,467.21,North
+1848,21-07-2025,Priya Reddy,Electronics,Headphones,4,1403.87,5615.48,653.88,West
+1849,19-08-2025,Aditi Singh,Clothing,Jacket,5,2925.49,14627.45,3385.83,East
+1850,13-05-2025,Sneha Rao,Furniture,Desk,2,6867.33,13734.66,3796.77,North
+1851,24-08-2025,Nikhil Nair,Electronics,Smartwatch,1,3159.31,3159.31,667.12,West
+1852,20-12-2025,Nikhil Singh,Clothing,Hoodie,5,1847.08,9235.4,1983.4,North
+1853,23-12-2025,Rohit Sharma,Furniture,Desk,1,7036.2,7036.2,1711.16,South
+1854,03-10-2025,Rohit Reddy,Home & Kitchen,Cookware Set,2,4146.06,8292.12,1701.64,East
+1855,20-03-2025,Varun Mehta,Home & Kitchen,Cookware Set,4,4134.38,16537.52,1708.19,West
+1856,20-07-2025,Priya Gupta,Electronics,Smartwatch,5,3319.84,16599.2,2306.73,North
+1857,02-11-2025,Ishita Singh,Electronics,Smartwatch,4,3744.03,14976.12,3405.8,North
+1858,14-12-2025,Neha Kumar,Home & Kitchen,Toaster,4,2105.61,8422.44,1894.4,North
+1859,28-11-2025,Kavya Mehta,Electronics,Smartwatch,5,3371.1,16855.5,1562.54,North
+1860,24-03-2025,Divya Kumar,Home & Kitchen,Storage Set,3,890.7,2672.1,446.9,West
+1861,17-12-2025,Aditya Nair,Clothing,Shirt,2,1201.83,2403.66,474.8,West
+1862,11-12-2025,Pooja Mehta,Furniture,Bookshelf,4,5678.2,22712.8,5601.34,South
+1863,13-04-2025,Ananya Nair,Furniture,Bookshelf,1,5373.74,5373.74,568.65,West
+1864,25-01-2025,Rahul Gupta,Electronics,Smartwatch,4,3362.56,13450.24,1639.4,East
+1865,17-01-2025,Arjun Gupta,Clothing,Jeans,2,1704.94,3409.88,882.79,West
+1866,13-05-2025,Aditya Gupta,Electronics,Speaker,2,2033.1,4066.2,507.54,North
+1867,26-01-2025,Varun Mehta,Clothing,Jeans,5,1633.37,8166.85,823.45,North
+1868,15-10-2025,Priya Verma,Electronics,Speaker,5,2324.15,11620.75,3131.52,North
+1869,30-05-2025,Varun Verma,Furniture,Chair,2,4869.89,9739.78,1085.07,West
+1870,14-04-2025,Varun Rao,Electronics,Mouse,3,676.85,2030.55,218.39,North
+1871,17-05-2025,Pooja Rao,Furniture,Table,3,6222.79,18668.37,2132.91,East
+1872,08-08-2025,Kavya Rao,Furniture,Desk,5,7382.58,36912.9,4637.6,West
+1873,22-09-2025,Arjun Reddy,Clothing,T-Shirt,4,464.56,1858.24,152.36,East
+1874,19-01-2025,Kiran Nair,Clothing,Shirt,2,1184.18,2368.36,375.75,North
+1875,05-06-2025,Aditya Gupta,Clothing,Shirt,4,1292.59,5170.36,1138.3,North
+1876,17-08-2025,Rohit Verma,Clothing,Hoodie,5,2059.77,10298.85,2266.35,West
+1877,03-10-2025,Aditya Rao,Clothing,Shirt,2,1291.43,2582.86,250.17,South
+1878,24-06-2025,Ananya Sharma,Clothing,Jeans,1,1603.73,1603.73,228.45,North
+1879,26-02-2025,Priya Gupta,Clothing,Jeans,3,1672.48,5017.44,1391.79,East
+1880,18-08-2025,Divya Nair,Clothing,T-Shirt,1,525.66,525.66,141.02,North
+1881,17-10-2025,Ishita Nair,Home & Kitchen,Kettle,2,1485.51,2971.02,825.35,South
+1882,21-10-2025,Kiran Rao,Clothing,Jacket,3,2893.48,8680.44,2109.48,South
+1883,04-07-2025,Varun Reddy,Electronics,Keyboard,5,1219.77,6098.85,1491.59,South
+1884,08-03-2025,Neha Kumar,Home & Kitchen,Toaster,1,1928.74,1928.74,318.2,West
+1885,22-07-2025,Vikram Nair,Electronics,Keyboard,5,1176.66,5883.3,1128.38,West
+1886,25-03-2025,Kiran Verma,Home & Kitchen,Toaster,4,2197.32,8789.28,1436.03,South
+1887,28-09-2025,Sneha Kumar,Home & Kitchen,Toaster,2,2296.57,4593.14,838.88,West
+1888,02-03-2025,Aditi Rao,Home & Kitchen,Mixer,2,3484.2,6968.4,1072.2,North
+1889,02-03-2025,Pooja Singh,Electronics,Keyboard,5,1149.5,5747.5,1060.73,East
+1890,29-10-2025,Kavya Sharma,Clothing,Jacket,4,2535.67,10142.68,1101.23,East
+1891,04-03-2025,Ishita Gupta,Clothing,Jeans,2,1702.12,3404.24,605.13,North
+1892,22-06-2025,Nikhil Mehta,Electronics,Smartwatch,4,3551.14,14204.56,2743.65,South
+1893,18-03-2025,Aditya Reddy,Furniture,Lamp,4,1894.2,7576.8,1617.22,West
+1894,10-12-2025,Varun Singh,Home & Kitchen,Cookware Set,4,4064.76,16259.04,1449.72,North
+1895,08-06-2025,Ishita Reddy,Furniture,Chair,5,4617.1,23085.5,5409.37,North
+1896,19-10-2025,Sai Kumar,Furniture,Lamp,5,1827.67,9138.35,827.7,West
+1897,16-04-2025,Meera Nair,Electronics,Headphones,5,1403.92,7019.6,588.21,West
+1898,09-09-2025,Rahul Gupta,Electronics,Speaker,5,2120.99,10604.95,2097.43,West
+1899,12-05-2025,Arjun Reddy,Furniture,Table,1,6967.54,6967.54,999.68,North
+1900,20-03-2025,Divya Rao,Furniture,Bookshelf,2,4869.98,9739.96,2275.85,South
+1901,02-06-2025,Nikhil Reddy,Electronics,Speaker,3,2059.84,6179.52,1375.93,East
+1902,03-03-2025,Priya Kumar,Furniture,Table,3,6185.31,18555.93,4978.84,South
+1903,28-02-2025,Vikram Sharma,Furniture,Table,5,6828.11,34140.55,5360.4,East
+1904,21-11-2025,Meera Sharma,Home & Kitchen,Storage Set,4,821.78,3287.12,281.97,East
+1905,18-10-2025,Kavya Mehta,Electronics,Mouse,5,721.22,3606.1,379.05,North
+1906,06-05-2025,Ishita Rao,Furniture,Desk,3,7560.66,22681.98,2577.53,West
+1907,01-12-2025,Ananya Sharma,Electronics,Headphones,4,1638.33,6553.32,1337.83,North
+1908,29-06-2025,Rohit Nair,Home & Kitchen,Kettle,5,1330.25,6651.25,1436.67,East
+1909,22-07-2025,Sneha Patel,Electronics,Mouse,5,708.83,3544.15,496.63,East
+1910,16-12-2025,Aditya Singh,Home & Kitchen,Cookware Set,5,4204.05,21020.25,5053.51,West
+1911,03-11-2025,Aditya Sharma,Clothing,Jeans,3,1549.32,4647.96,799.26,South
+1912,30-03-2025,Kavya Verma,Electronics,Speaker,4,1981.88,7927.52,649.39,West
+1913,09-02-2025,Ishita Sharma,Home & Kitchen,Storage Set,1,951.71,951.71,199.69,West
+1914,01-04-2025,Rahul Reddy,Electronics,Keyboard,4,1278.59,5114.36,775.3,West
+1915,24-05-2025,Pooja Kumar,Clothing,Jeans,4,1443,5772,1319.65,North
+1916,19-01-2025,Vikram Mehta,Clothing,Jeans,2,1753.64,3507.28,959.1,South
+1917,14-09-2025,Neha Patel,Electronics,Mouse,4,645.53,2582.12,349.8,South
+1918,13-05-2025,Rakesh Kumar,Furniture,Chair,5,4165.42,20827.1,1937.13,East
+1919,21-08-2025,Rahul Rao,Furniture,Chair,5,4603.01,23015.05,4974.38,North
+1920,27-08-2025,Neha Gupta,Clothing,Shirt,4,1145.77,4583.08,990.1,North
+1921,11-06-2025,Rahul Rao,Furniture,Chair,3,4876.55,14629.65,2728.17,South
+1922,26-04-2025,Kavya Reddy,Clothing,T-Shirt,5,530.77,2653.85,737.91,South
+1923,19-02-2025,Rahul Mehta,Furniture,Desk,3,7216.21,21648.63,4442.28,West
+1924,31-08-2025,Meera Gupta,Electronics,Speaker,3,2349.82,7049.46,912.42,North
+1925,14-11-2025,Varun Reddy,Clothing,Hoodie,2,2068.55,4137.1,972.84,West
+1926,22-12-2025,Arjun Patel,Electronics,Headphones,1,1625.01,1625.01,252.65,North
+1927,22-02-2025,Priya Verma,Home & Kitchen,Mixer,3,3270.87,9812.61,1632.5,North
+1928,30-04-2025,Aditi Nair,Clothing,Shirt,4,1103,4412,1016.49,North
+1929,14-11-2025,Sneha Gupta,Home & Kitchen,Toaster,4,2223.97,8895.88,2277.24,North
+1930,07-01-2025,Aditi Reddy,Home & Kitchen,Storage Set,3,915.81,2747.43,279.14,South
+1931,14-11-2025,Varun Patel,Furniture,Lamp,3,1747.94,5243.82,924.38,South
+1932,20-09-2025,Pooja Singh,Furniture,Chair,1,4164.91,4164.91,820.09,South
+1933,05-01-2025,Sai Nair,Furniture,Table,3,6634.33,19902.99,2750.85,South
+1934,28-01-2025,Kavya Gupta,Electronics,Mouse,5,744.69,3723.45,714.49,South
+1935,22-12-2025,Varun Nair,Furniture,Desk,1,7262.33,7262.33,1551.03,East
+1936,21-08-2025,Priya Mehta,Clothing,Hoodie,3,1869.1,5607.3,630.57,South
+1937,04-09-2025,Aditya Rao,Electronics,Mouse,2,695.32,1390.64,170.53,South
+1938,16-01-2025,Ishita Reddy,Home & Kitchen,Cookware Set,1,4084.77,4084.77,387.02,South
+1939,04-07-2025,Priya Sharma,Clothing,Shirt,2,1231.52,2463.04,646.65,South
+1940,31-03-2025,Aditya Verma,Furniture,Bookshelf,2,4907.7,9815.4,1299.56,South
+1941,21-02-2025,Rahul Patel,Furniture,Desk,1,7014.12,7014.12,928.37,West
+1942,10-07-2025,Ananya Verma,Electronics,Keyboard,2,1153.22,2306.44,295.29,West
+1943,08-04-2025,Rohit Verma,Electronics,Headphones,2,1614.82,3229.64,342.86,West
+1944,24-01-2025,Aditi Nair,Clothing,Jacket,5,2760.54,13802.7,2860.31,South
+1945,24-05-2025,Kiran Verma,Clothing,Jeans,3,1519.09,4557.27,938.3,West
+1946,27-03-2025,Sai Rao,Furniture,Chair,4,4761.9,19047.6,3866.23,East
+1947,27-09-2025,Neha Mehta,Home & Kitchen,Storage Set,4,842.22,3368.88,749.57,West
+1948,29-11-2025,Priya Kumar,Clothing,Hoodie,4,1952.48,7809.92,1859.74,South
+1949,13-07-2025,Rakesh Patel,Furniture,Table,2,6364.67,12729.34,1797.38,East
+1950,16-08-2025,Sai Gupta,Clothing,Hoodie,1,1761.05,1761.05,170.48,South
+1951,28-08-2025,Kavya Rao,Electronics,Smartwatch,5,3584.79,17923.95,2961.4,East
+1952,30-04-2025,Vikram Reddy,Home & Kitchen,Kettle,3,1367.06,4101.18,475.38,East
+1953,22-05-2025,Meera Reddy,Electronics,Keyboard,5,1203.07,6015.35,1255.59,North
+1954,12-12-2025,Aditya Singh,Electronics,Keyboard,1,1211.05,1211.05,177.72,East
+1955,06-10-2025,Vikram Sharma,Clothing,Jeans,5,1759.36,8796.8,2460.3,East
+1956,02-12-2025,Rahul Mehta,Clothing,Jacket,4,3049.66,12198.64,2981.01,South
+1957,30-04-2025,Sai Nair,Home & Kitchen,Cookware Set,2,4387.6,8775.2,1070.36,West
+1958,24-12-2025,Kavya Kumar,Home & Kitchen,Kettle,1,1347.66,1347.66,158.44,West
+1959,07-03-2025,Divya Sharma,Home & Kitchen,Storage Set,1,877.45,877.45,171.54,West
+1960,26-07-2025,Ishita Singh,Clothing,Jacket,2,2754.72,5509.44,1196.39,East
+1961,19-06-2025,Rakesh Nair,Electronics,Speaker,1,2385.74,2385.74,264.19,West
+1962,01-09-2025,Sneha Gupta,Home & Kitchen,Cookware Set,4,3833.52,15334.08,2411.85,West
+1963,17-01-2025,Aditi Mehta,Clothing,T-Shirt,2,460.43,920.86,175.5,North
+1964,16-04-2025,Meera Singh,Furniture,Desk,1,8117.02,8117.02,1275.82,North
+1965,30-07-2025,Nikhil Patel,Home & Kitchen,Mixer,3,3211.86,9635.58,1101.97,North
+1966,16-04-2025,Kiran Kumar,Furniture,Lamp,4,1792.17,7168.68,672.08,East
+1967,28-10-2025,Rohit Verma,Home & Kitchen,Toaster,2,2143.56,4287.12,1148.22,West
+1968,24-07-2025,Aditi Kumar,Clothing,Jeans,1,1757.15,1757.15,297.22,East
+1969,28-05-2025,Varun Gupta,Home & Kitchen,Toaster,4,2131.98,8527.92,1939.74,East
+1970,13-11-2025,Kavya Mehta,Home & Kitchen,Storage Set,2,884.71,1769.42,205.1,West
+1971,03-05-2025,Ananya Singh,Furniture,Lamp,1,1761.68,1761.68,474.13,East
+1972,04-03-2025,Pooja Reddy,Electronics,Mouse,4,687.58,2750.32,639.1,North
+1973,23-01-2025,Varun Sharma,Clothing,Shirt,4,1119.56,4478.24,543.99,North
+1974,23-07-2025,Priya Sharma,Home & Kitchen,Toaster,3,2203.3,6609.9,1660.11,East
+1975,25-08-2025,Arjun Reddy,Electronics,Mouse,3,723.84,2171.52,375.35,South
+1976,29-03-2025,Rahul Nair,Home & Kitchen,Cookware Set,4,4469.16,17876.64,4438.99,North
+1977,09-02-2025,Rahul Singh,Furniture,Bookshelf,1,5236.04,5236.04,828.18,South
+1978,12-12-2025,Ishita Kumar,Home & Kitchen,Kettle,2,1320.67,2641.34,229.5,West
+1979,27-01-2025,Aditi Sharma,Electronics,Speaker,1,2151.87,2151.87,304.84,North
+1980,16-02-2025,Rahul Rao,Home & Kitchen,Cookware Set,2,4094.7,8189.4,1045.85,North
+1981,19-02-2025,Ananya Patel,Electronics,Keyboard,2,1243.19,2486.38,230.32,North
+1982,17-11-2025,Rohit Nair,Home & Kitchen,Storage Set,1,956.81,956.81,138.29,South
+1983,15-06-2025,Ananya Sharma,Home & Kitchen,Toaster,1,1987.61,1987.61,201.1,West
+1984,03-12-2025,Vikram Nair,Clothing,T-Shirt,4,471.28,1885.12,233.79,East
+1985,13-09-2025,Sneha Verma,Electronics,Headphones,2,1473.33,2946.66,688.07,South
+1986,18-07-2025,Kiran Gupta,Clothing,T-Shirt,5,482.44,2412.2,497.33,South
+1987,27-10-2025,Varun Rao,Clothing,Shirt,1,1160.43,1160.43,234.07,South
+1988,08-06-2025,Meera Rao,Electronics,Mouse,1,716.29,716.29,185.77,South
+1989,19-03-2025,Nikhil Kumar,Electronics,Headphones,2,1462.36,2924.72,407.48,North
+1990,23-05-2025,Aditya Sharma,Furniture,Lamp,4,1886.13,7544.52,1099.52,West
+1991,05-05-2025,Rohit Verma,Clothing,T-Shirt,2,534.69,1069.38,156.4,North
+1992,04-04-2025,Varun Sharma,Furniture,Desk,5,8059.06,40295.3,7426.2,North
+1993,15-04-2025,Kiran Reddy,Home & Kitchen,Mixer,2,2913.35,5826.7,1622.17,South
+1994,09-06-2025,Ananya Kumar,Furniture,Desk,5,6867.25,34336.25,7725.58,South
+1995,18-08-2025,Rohit Singh,Home & Kitchen,Cookware Set,5,3989.13,19945.65,2733.96,West
+1996,05-08-2025,Sai Nair,Electronics,Keyboard,4,1170.65,4682.6,815.44,West
+1997,12-02-2025,Divya Nair,Furniture,Table,1,6840.51,6840.51,1131.96,South
+1998,12-07-2025,Ishita Nair,Furniture,Bookshelf,4,5162.2,20648.8,3525.18,West
+1999,08-04-2025,Rahul Sharma,Electronics,Keyboard,2,1251.57,2503.14,298.23,East
+2000,11-07-2025,Nikhil Mehta,Home & Kitchen,Toaster,4,2284.92,9139.68,2505.17,East
