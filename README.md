@@ -107,7 +107,3 @@ python analysis.py
 ## 👩‍💻 Author
 
 **GitHub:** [gunigantishilpa20](https://github.com/gunigantishilpa20)
-
----
-
-⭐ If you find this project useful, consider giving it a star!
